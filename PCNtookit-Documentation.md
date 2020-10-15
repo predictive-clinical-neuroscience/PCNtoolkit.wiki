@@ -6,28 +6,10 @@ Normative modelling essentially involves fitting a regression function to predic
 
 ```
 import pcntoolkit
-import os
-import sys
-#from pcntoolkit.normative import estimate
-sys.path.append('/home/preclineu/andmar/sfw/PCNtoolkit/pcntoolkit')
-from normative import estimate
+from pcntoolkit.normative import estimate
 
-#wdir = '/home/mrstats/andmar/py.sandbox/normative_nimg'
-##wdir = '/Users/andre/data/normative_nimg'
-#maskfile = os.path.join(wdir, 'mask_3mm_left_striatum.nii.gz')
-#respfile = os.path.join(wdir, 'shoot_data_3mm_n50.nii.gz')
-#covfile = os.path.join(wdir, 'covariates_basic_n50.txt')
-#cvfolds = 2
-
-# with test covariates
-wdir = '/home/preclineu/andmar/py.sandbox/normative_nimg'
-##wdir = '/Users/andre/data/normative_nimg'
-maskfile = os.path.join(wdir, 'mask_3mm_left_striatum.nii.gz')
-respfile = os.path.join(wdir, 'shoot_data_3mm_n500.nii.gz')
-covfile = os.path.join(wdir, 'covariates_basic_n500.txt')
-testresp = os.path.join(wdir, 'shoot_data_3mm_last100.nii.gz')
-testcov = os.path.join(wdir, 'covariates_basic_last100.txt')
-estimate(covfile, respfile, maskfile=maskfile, testresp=testresp, testcov=testcov,alg="blr")#, configparam=4)
+# estimate a normative model
+estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", testresp="resp_test.nii.gz", testcov="cov_test.txt", alg="blr")
 ```
 
 
