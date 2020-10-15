@@ -10,6 +10,27 @@ from pcntoolkit.normative import estimate
 
 # estimate a normative model
 estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", testresp="resp_test.nii.gz", testcov="cov_test.txt", alg="blr")
+
+
+resp_file_txt = os.path.join(data_dir, 'resp.txt')
+cov_file_txt = os.path.join(data_dir, 'cov.txt')
+
+estimate(cov_file_txt, resp_file_txt, testresp = resp_file_txt, testcov=cov_file_txt ,alg=alt_alg, configparam=2)
+
+print(test_num, "Testing again using the same data under cross-validation")
+estimate(cov_file_txt, resp_file_txt, cvfolds=2 ,alg=alt_alg, configparam=1)
+
+save_output(os.getcwd(), tdir)
+test_num, tdir = update_test_counter(test_num, test_dir)
+
+print(test_num, "Testing larger dataset (blr with pkl data)...")
+print("----------------------------------------------------------------------")
+
+cov_file_tr = os.path.join(data_dir,'cov_big_tr.txt')
+cov_file_te = os.path.join(data_dir,'cov_big_te.txt')
+resp_file_tr = os.path.join(data_dir,'resp_big_tr.txt')
+resp_file_te = os.path.join(data_dir,'resp_big_te.txt')
+
 ```
 
 
