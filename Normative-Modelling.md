@@ -85,7 +85,8 @@ The same can be done by importing the estimate function from normative.py. For e
 from pcntoolkit.normative import estimate
 
 # estimate a normative model
-estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", testresp="resp_test.nii.gz", testcov="cov_test.txt", alg="blr")
+estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", \\
+         testresp="resp_test.nii.gz", testcov="cov_test.txt", alg="blr")
 ```
 
 The estimate function does all these operations in a single step. In some cases it may be desirable to separate these steps. For example, if a normative model has been estimated on a large dataset, it may be desirable to save the model before applying it to a new dataset (e.g. from a a different site). That can also be achieved using the ```func``` argument. For example, using the following code snippet: 
