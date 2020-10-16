@@ -65,6 +65,7 @@ key value | Description | Reference
 ----------|-------------|------------
 gpr | Gaussian Process Regression | [Marquand et al 2016](https://www.sciencedirect.com/science/article/pii/S0006322316000020)
 hbr | Hierarchical Bayesian Regression | [Kia et al 2020](https://arxiv.org/abs/2005.12055) 
+np | Neural Processes | [Kia et al 2018](https://arxiv.org/abs/1812.04998)
 
 ### Basic usage (scripted)
 
