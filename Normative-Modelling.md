@@ -1,3 +1,5 @@
+### Overview
+
 Normative modelling essentially aims to predict centiles of variance in a response variable (e.g. a region of interest or other neuroimaging-derived measure) on the basis of a set of covariates (e.g. age, clinical scores, diagnosis) A conceptual overview of the approach can be found in [this publication](https://www.nature.com/articles/s41380-019-0441-1). For example, the image below shows an example of a normative model that aims to predict vertex-wise cortical thickness data.
 
 [[images/nm_concept.png]]
@@ -8,7 +10,7 @@ In practice, this is done by regressing the biological response variables agains
 
 There are many options for this, but techniques that provide a distributional form for the centiles are appealing, since they help to estimate extreme centiles more efficiently. Bayesian methods are also beneficial in this regard because they also allow separation of modelling uncertainty from variation in the data. Many applications of normative modelling use Gaussian Process Regression, which is the default method in this toolkit. Typically (but not [always](https://link.springer.com/chapter/10.1007/978-3-030-00931-1_15)), each response variable is estimated independently.
 
-### data formats
+### Data formats
 Generally the covariates are specified in text format (with one subject per line) following data formats are supported: 
 
 * NIfTI (e.g. .nii.gz or .img/.hdr)
