@@ -11,14 +11,30 @@ In practice, this is done by regressing the biological response variables agains
 There are many options for this, but techniques that provide a distributional form for the centiles are appealing, since they help to estimate extreme centiles more efficiently. Bayesian methods are also beneficial in this regard because they also allow separation of modelling uncertainty from variation in the data. Many applications of normative modelling use Gaussian Process Regression, which is the default method in this toolkit. Typically (but not [always](https://link.springer.com/chapter/10.1007/978-3-030-00931-1_15)), each response variable is estimated independently.
 
 ### Data formats
-Generally the covariates are specified in text format (with one subject per line) following data formats are supported: 
+Generally the covariates are specified in text format, roughly following the FSL convention in that the text file should contain one entry 
+(i.e. subject) per line, with columns space or tab separated and no headers. For example: 
+
+```
+# head cov.txt
+52 55 94 4.6
+49 43 59 4.6
+56 80 63 5.6
+39 48 42 4.3
+...
+```
+
+For the response variables, the following data formats are supported:
 
 * NIfTI (e.g. .nii.gz or .img/.hdr)
 * CIFTI (e.g. .dtseries.nii)
 * Pickle/pandas (e.g. .pkl)
 * ASCII text (e.g. .txt, .csv, .tsv)
 
-In practice this can be done using a call to the ```normative.py``` script which can be run from the command line or imported as a python module. For example, the following command will estimate a normative model on the basis of the matrix of covariates and responses specified in cov.txt and resp.txt respectively. These are simply tab or space separated ASCII text files that contain the variables of interest, with one subject per row. 
+For nifti/cifti formats, data should be in timeseries format with subjects along the time dimension.
+
+### Basic usage
+
+The simplest method to estimate a normative model is using the ```normative.py``` script which can be run from the command line or imported as a python module. For example, the following command will estimate a normative model on the basis of the matrix of covariates and responses specified in cov.txt and resp.txt respectively. These are simply tab or space separated ASCII text files that contain the variables of interest, with one subject per row. 
 
 ```
 # python normative.py -c cov.txt -k 5 -a "blr" resp.txt
