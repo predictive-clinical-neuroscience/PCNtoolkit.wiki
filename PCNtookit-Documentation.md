@@ -4,6 +4,8 @@ Welcome! This toolkit is is designed for multi-purpose tasks in clinical neuroim
 
 Normative modelling essentially involves fitting a regression function to predict centiles of variance in a response variable (e.g. a region of interest or other neuroimaging-derived measure) on the basis of a set of covariates (e.g. age, clinical scores, diagnosis) A conceptual overview of the approach can be found in [this publication](https://www.nature.com/articles/s41380-019-0441-1).
 
+[[images/nm_concept.png]]
+
 ```
 import pcntoolkit
 from pcntoolkit.normative import estimate
