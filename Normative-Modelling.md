@@ -85,7 +85,7 @@ The same can be done by importing the estimate function from normative.py. For e
 from pcntoolkit.normative import estimate
 
 # estimate a normative model
-estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", \\
+estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", \
          testresp="resp_test.nii.gz", testcov="cov_test.txt", alg="blr")
 ```
 
