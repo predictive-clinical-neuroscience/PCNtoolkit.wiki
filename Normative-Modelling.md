@@ -40,17 +40,17 @@ The simplest method to estimate a normative model is using the ```normative.py``
 # python normative.py -c cov.txt -k 5 -a "blr" resp.txt
 ```
 
-The argument ``-a`` tells the algorithm to use Bayesian Linear regression rather than the default Gaussian process regression model and ``-k 5`` tells the command to run internal 5-fold cross-validation across all subjects in the covariates and responses files. Cross-validation or 
+The argument ``-a`` tells the algorithm to use Bayesian Linear regression rather than the default Gaussian process regression model and ``-k 5`` tells the command to run internal 5-fold cross-validation across all subjects in the covariates and responses files. Alternatively, the model can be evaluated on a separate dataset by specifying test covariates (and optionally also test responses).
 
 Argument | keyword | Description
 ---------|------------------|------------
 -c | covfunc | Covariate file
--k | cvfolds | 
--m | maskfile | mask (nifti / cifti only)
+-k | cvfolds | Number of cross-validation folds
 -t | testcov | Test covariates
 -r | testresp | Test responses
--a | alg |
--s | - | standardize the data 
+-m | maskfile | mask to apply to the response variables (nifti/cifti only)
+-a | alg | Estimation algorithm: 'gpr' (default), 'blr', 'np', 'hbr' or 'rfa'. See below
+-s | standardize | Skip standardization the data?
 
 ### Basic usage (scripted)
 
