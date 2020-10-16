@@ -11,9 +11,9 @@ There are many options for this, but techniques that provide a distributional fo
 In practice this can be done using a call to the ```normative.py``` script which can be run from the command line or imported as a python module. For example, the following command will estimate a normative model on the basis of the matrix of covariates and responses specified in cov.txt and resp.txt respectively. These are simply tab or space separated ASCII text files that contain the variables of interest, with one subject per row. 
 
 ```
-# python normative.py -c cov.txt -k 5 resp.txt
+# python normative.py -c cov.txt -k 5 -a "blr" resp.txt
 ```
-
+The argument ``-a`` tells the algorithm to use Bayesian Linear regression rather than the default Gaussian process regression model and ``-k 5`` tells the command to run 5-fold cross-validation across all subjects in the covariates and responses files.
 
 The same can be done by estimating 
 
