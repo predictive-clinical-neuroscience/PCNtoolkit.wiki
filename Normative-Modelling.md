@@ -68,46 +68,34 @@ cvfolds | -k num_folds | Number of cross-validation folds
 testcov | -t filename | Test covariates
 testresp | -r filename| Test responses
 maskfile | -m filename | mask to apply to the response variables (nifti/cifti only)
-alg | -a | Estimation algorithm: 'gpr' (default), 'blr', 'np', 'hbr' or 'rfa'. See below
-standardize | -s (skip) | standardize the covariates and response variables using the training data
-configparam | -x config | Pass the value of config to the estimation algorithm (Deprecated)
-outputsuffix | | suffix to apply to the output variables 
-saveoutput | | write output (default = True)
-savemodel | | save the model coefficients and meta-data (default = False)
-warp |  | warping function to apply to the responses (blr only)
-
+alg | -a algorithm | Estimation algorithm: 'gpr' (default), 'blr', 'np', 'hbr' or 'rfa'. See table above.
+function | -f function | function to call (estimate, predict, transfer, extend). See below
+standardize | -s (skip) | Standardize the covariates and response variables using the training data
+configparam | -x config | Pass the value of config to the estimation algorithm (deprecated)
+outputsuffix | | Suffix to apply to the output variables 
+saveoutput | | Write output (default = True)
+savemodel | | Save the model coefficients and meta-data (default = False)
+warp |  | Warping function to apply to the responses (blr only)
 
 ### Basic usage (scripted)
 
-The same can be done by importing the estimate function from normative.py
+The same can be done by importing the estimate function from normative.py. For example, the following code snippet will: (i) mask the nifti data specified in resp_train.nii.gz using the mask specified (which must have the same voxel size as the response variables) (ii) fit a linear normative model to each voxel, (iii) apply this to make predictions using the test covariates and (iv) compute deviation scores and error metrics by comparing against the true test response variables. 
 
 ```
 from pcntoolkit.normative import estimate
 
 # estimate a normative model
 estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", testresp="resp_test.nii.gz", testcov="cov_test.txt", alg="blr")
+```
 
-
-resp_file_txt = os.path.join(data_dir, 'resp.txt')
-cov_file_txt = os.path.join(data_dir, 'cov.txt')
-
-estimate(cov_file_txt, resp_file_txt, testresp = resp_file_txt, testcov=cov_file_txt ,alg=alt_alg, configparam=2)
-
-print(test_num, "Testing again using the same data under cross-validation")
-estimate(cov_file_txt, resp_file_txt, cvfolds=2 ,alg=alt_alg, configparam=1)
-
-save_output(os.getcwd(), tdir)
-test_num, tdir = update_test_counter(test_num, test_dir)
-
-print(test_num, "Testing larger dataset (blr with pkl data)...")
-print("----------------------------------------------------------------------")
-
-cov_file_tr = os.path.join(data_dir,'cov_big_tr.txt')
-cov_file_te = os.path.join(data_dir,'cov_big_te.txt')
-resp_file_tr = os.path.join(data_dir,'resp_big_tr.txt')
-resp_file_te = os.path.join(data_dir,'resp_big_te.txt')
+The estimate function does all these operations in a single step. In some cases it may be desirable to separate these steps. For example, if a normative model has been estimated on a large dataset, it may be desirable to save the model before applying it to a new dataset (e.g. from a a different site). That can also be achieved using the ```func``` argument. For example, using the following code snippet: 
 
 ```
+still to come
+```
+### Paralellizing the operations to speed things up
+
+Normative model estimation is typically quite computationally expensive, especially for large datasets. Therefore 
 
 ## References 
 
