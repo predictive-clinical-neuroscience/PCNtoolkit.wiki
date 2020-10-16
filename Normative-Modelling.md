@@ -2,9 +2,11 @@ Normative modelling essentially aims to predict centiles of variance in a respon
 
 [[images/nm_concept.png]]
 
-This is operationalised simply as a regression that predicts a set of response variables from a set of clinical or demographic covariates, which we can store as matrices: 
+This is operationalised simply by regressing the biological response variables against a set of clinical or demographic covariates, both of which we can store as matrices: 
 
 [[images/nm_overview.png]]
+
+There are many options for this, but techniques that provide a distributional form for the centiles are appealing, since they help to estimate extreme centiles more efficiently. Bayesian methods are also beneficial in this regard because they also allow separation of modelling uncertainty from variation in the data. Many applications of normative modelling use Gaussian Process Regression, which is the default method in this toolkit. 
 
 ```
 import pcntoolkit
