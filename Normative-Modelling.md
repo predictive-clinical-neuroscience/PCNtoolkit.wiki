@@ -2,7 +2,7 @@ Normative modelling essentially aims to predict centiles of variance in a respon
 
 [[images/nm_concept.png]]
 
-This is operationalised simply by regressing the biological response variables against a set of clinical or demographic covariates, both of which we can store as matrices: 
+This is operationalised simply by regressing the biological response variables against a set of clinical or demographic covariates. In the instructions that follow, it is helpful to think of these as being stored in matrices: 
 
 [[images/nm_overview.png]]
 
