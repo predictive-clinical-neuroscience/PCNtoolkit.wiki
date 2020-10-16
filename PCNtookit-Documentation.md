@@ -2,9 +2,13 @@ Welcome! This toolkit is is designed for multi-purpose tasks in clinical neuroim
 
 ## Normative modelling
 
-Normative modelling essentially involves fitting a regression function to predict centiles of variance in a response variable (e.g. a region of interest or other neuroimaging-derived measure) on the basis of a set of covariates (e.g. age, clinical scores, diagnosis) A conceptual overview of the approach can be found in [this publication](https://www.nature.com/articles/s41380-019-0441-1).
+Normative modelling essentially aims to predict centiles of variance in a response variable (e.g. a region of interest or other neuroimaging-derived measure) on the basis of a set of covariates (e.g. age, clinical scores, diagnosis) A conceptual overview of the approach can be found in [this publication](https://www.nature.com/articles/s41380-019-0441-1). Most commonly, this involves fitting a separate model to each of a number of different neuroimaging-derived measures. For example, the image below shows an example of a normative model that aims to predict vertex-wise cortical thickness data.
 
 [[images/nm_concept.png]]
+
+This is operationalised simply as a regression that predicts a set of response variables from a set of clinical or demographic covariates, which we can store as matrices: 
+
+[[images/nm_overview.png]]
 
 ```
 import pcntoolkit
