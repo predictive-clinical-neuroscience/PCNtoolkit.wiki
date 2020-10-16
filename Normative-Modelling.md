@@ -8,11 +8,13 @@ This is operationalised simply by regressing the biological response variables a
 
 There are many options for this, but techniques that provide a distributional form for the centiles are appealing, since they help to estimate extreme centiles more efficiently. Bayesian methods are also beneficial in this regard because they also allow separation of modelling uncertainty from variation in the data. Many applications of normative modelling use Gaussian Process Regression, which is the default method in this toolkit. Typically (but not [always](https://link.springer.com/chapter/10.1007/978-3-030-00931-1_15), each response variable is estimated independently.
 
-In practice this can be done using a call to the ```normative.py``` script either from the command line: 
+In practice this can be done using a call to the ```normative.py``` script which can be run from the command line or imported as a python module. For example, the following command will estimate a normative model on the basis of the matrix of covariates and responses specfied in covariates 
 
 ```
-# python normative.py r
+# python normative.py -c covariates.txt -k 5 responses.txt
 ```
+
+
 
 ```
 import pcntoolkit
