@@ -43,13 +43,13 @@ The simplest method to estimate a normative model is using the ```normative.py``
 The argument ``-a`` tells the algorithm to use Bayesian Linear regression rather than the default Gaussian process regression model and ``-k 5`` tells the command to run internal 5-fold cross-validation across all subjects in the covariates and responses files. Alternatively, the model can be evaluated on a separate dataset by specifying test covariates (and optionally also test responses).
 The following estimation algorithms are supported
 
-**Table 2:** Estimation algorithms
+**Table 1:** Estimation algorithms
 key value | Description | Reference 
 ----------|-------------|------------
 gpr | Gaussian Process Regression | [Marquand et al 2016](https://www.sciencedirect.com/science/article/pii/S0006322316000020)
 hbr | Hierarchical Bayesian Regression | [Kia et al 2020](https://arxiv.org/abs/2005.12055) 
-np | Neural Processes | [Kia et al 2018](https://arxiv.org/abs/1812.04998)
 blr | Bayesian Linear Regression | [Huertas et al 2017](https://www.sciencedirect.com/science/article/pii/S1053811917306560) 
+np | Neural Processes | [Kia et al 2018](https://arxiv.org/abs/1812.04998)
 rfa | Random Feature Approximation | [Rahimi and Recht 2007](https://people.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf)
 
 Note that keyword arguments can also be specified from the command line to offer additional flexibility. For example, the following command will fit a normative model to the same data, but without standardizing the data first and additionally writing out model coefficients (this is not done by default because they can use a lot of disk space). 
@@ -58,22 +58,24 @@ Note that keyword arguments can also be specified from the command line to offer
 # python normative.py -c cov.txt -k 5 -a "blr" resp.txt standardize=False savemodel=True
 ```
 
-A full set of keyword arguments is provided in the Table below: 
+A full set of keyword arguments is provided in the table below. At a minimum, a set of responses and covariates must be provided and either the number of cross-validation folds or test covariates.
 
-**Table 1:** command line arguments
+**Table 2:** Keywords and command line arguments
 keyword | Command line shortcut | Description
 --------|-----------------------|------------
-covfunc | -c | Covariate file
-cvfolds | -k | Number of cross-validation folds
-testcov | -t | Test covariates
-testresp | -r | Test responses
-maskfile | -m | mask to apply to the response variables (nifti/cifti only)
+covfunc | -c filename | Covariate file
+cvfolds | -k num_folds | Number of cross-validation folds
+testcov | -t filename | Test covariates
+testresp | -r filename| Test responses
+maskfile | -m filename | mask to apply to the response variables (nifti/cifti only)
 alg | -a | Estimation algorithm: 'gpr' (default), 'blr', 'np', 'hbr' or 'rfa'. See below
 standardize | -s (skip) | standardize the covariates and response variables using the training data
+configparam | -x config | Pass the value of config to the estimation algorithm (Deprecated)
 outputsuffix | | suffix to apply to the output variables 
 saveoutput | | write output (default = True)
 savemodel | | save the model coefficients and meta-data (default = False)
 warp |  | warping function to apply to the responses (blr only)
+
 
 ### Basic usage (scripted)
 
