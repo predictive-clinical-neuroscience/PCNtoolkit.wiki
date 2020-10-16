@@ -6,7 +6,7 @@ In practice, this is done by regressing the biological response variables agains
 
 [[images/nm_overview.png]]
 
-There are many options for this, but techniques that provide a distributional form for the centiles are appealing, since they help to estimate extreme centiles more efficiently. Bayesian methods are also beneficial in this regard because they also allow separation of modelling uncertainty from variation in the data. Many applications of normative modelling use Gaussian Process Regression, which is the default method in this toolkit. Typically (but not [always](https://link.springer.com/chapter/10.1007/978-3-030-00931-1_15), each response variable is estimated independently.
+There are many options for this, but techniques that provide a distributional form for the centiles are appealing, since they help to estimate extreme centiles more efficiently. Bayesian methods are also beneficial in this regard because they also allow separation of modelling uncertainty from variation in the data. Many applications of normative modelling use Gaussian Process Regression, which is the default method in this toolkit. Typically (but not [always](https://link.springer.com/chapter/10.1007/978-3-030-00931-1_15)), each response variable is estimated independently.
 
 In practice this can be done using a call to the ```normative.py``` script which can be run from the command line or imported as a python module. For example, the following command will estimate a normative model on the basis of the matrix of covariates and responses specified in cov.txt and resp.txt respectively. These are simply tab or space separated ASCII text files that contain the variables of interest, with one subject per row. 
 
@@ -15,10 +15,9 @@ In practice this can be done using a call to the ```normative.py``` script which
 ```
 The argument ``-a`` tells the algorithm to use Bayesian Linear regression rather than the default Gaussian process regression model and ``-k 5`` tells the command to run 5-fold cross-validation across all subjects in the covariates and responses files.
 
-The same can be done by estimating 
+The same can be done by importing the estimate function from normative.py
 
 ```
-import pcntoolkit
 from pcntoolkit.normative import estimate
 
 # estimate a normative model
