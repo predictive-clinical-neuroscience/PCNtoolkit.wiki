@@ -58,6 +58,14 @@ Note that keyword arguments can also be specified from the command line to offer
 # python normative.py -c cov.txt -k 5 -a "blr" resp.txt standardize=False savemodel=True
 ```
 
+The following estimation algorithms are supported
+
+**Table 2:** Estimation algorithms
+key value | Description | Reference 
+----------|-------------|------------
+gpr | Gaussian Process Regression | [Marquand et al 2016](https://www.sciencedirect.com/science/article/pii/S0006322316000020)
+hbr | Hierarchical Bayesian Regression | [Kia et al 2020](https://arxiv.org/abs/2005.12055) 
+
 ### Basic usage (scripted)
 
 The same can be done by importing the estimate function from normative.py
@@ -89,3 +97,8 @@ resp_file_tr = os.path.join(data_dir,'resp_big_tr.txt')
 resp_file_te = os.path.join(data_dir,'resp_big_te.txt')
 
 ```
+
+## References 
+
+[Marquand et al 2016](https://www.sciencedirect.com/science/article/pii/S0006322316000020)
+[Kia et al 2020](https://arxiv.org/abs/2005.12055) 
