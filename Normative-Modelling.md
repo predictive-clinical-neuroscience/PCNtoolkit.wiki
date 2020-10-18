@@ -40,7 +40,7 @@ The simplest method to estimate a normative model is using the ```normative.py``
 # python normative.py -c cov.txt -k 5 -a blr resp.txt
 ```
 
-The argument ``-a`` tells the script to use Bayesian Linear regression rather than the default Gaussian process regression model and ``-k 5`` tells the script to run internal 5-fold cross-validation across all subjects in the covariates and responses files. Alternatively, the model can be evaluated on a separate dataset by specifying test covariates (and optionally also test responses).
+The argument ``-a blr`` tells the script to use Bayesian Linear regression rather than the default Gaussian process regression model and ``-k 5`` tells the script to run internal 5-fold cross-validation across all subjects in the covariates and responses files. Alternatively, the model can be evaluated on a separate dataset by specifying test covariates (and optionally also test responses).
 The following estimation algorithms are supported
 
 **Table 1:** Estimation algorithms
