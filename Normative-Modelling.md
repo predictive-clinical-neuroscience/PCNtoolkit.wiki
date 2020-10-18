@@ -138,8 +138,10 @@ execute_nm(working_dir, python_path, normative_path, job_name, cov_file.txt, \
 # wait until jobs complete ... 
 
 # reassemble results 
-collect_nm(tdir, job_name, collect=True, binary=True)
+collect_nm(working_dir, job_name, collect=True, binary=True)
 
 # remove temporary files
-delete_nm(tdir, binary=True)
+delete_nm(working_dir, binary=True)
 ```
+
+At the present time, only ASCII and pickle format are supported using normative parallel. Note also that it may be necessary to customise the script to support your local cluster architecture. This can be done using fairly obvious modifications to the ``execute_nm()`` function. 
