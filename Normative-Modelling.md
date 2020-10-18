@@ -92,7 +92,7 @@ estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", \
 The estimate function does all these operations in a single step. In some cases it may be desirable to separate these steps. For example, if a normative model has been estimated on a large dataset, it may be desirable to save the model before applying it to a new dataset (e.g. from a a different site). For example, the following code snippet will first fit a model, then apply it to a set of dummy covariates so that the normative model can be plotted 
 
 ```
-from normative import estimate, predict
+from pcntoolkit.normative import estimate, predict
 
 # fit a normative model, using training covariates and responses
 # then apply to test dataset. Saved with file suffix '_estimate'
@@ -106,11 +106,17 @@ yhat, s2 = predict(cov_file_dummy)
 ```
 The same can be achieved from the command line, using te ``-f`` argument, for example, by specifying ``-f predict``.
 
-### Paralellizing the operations to speed things up
+### Paralellising estimation to speed things up
 
-Normative model estimation is typically quite computationally expensive, especially for large datasets. This is exacerbated by large datasets (e.g. voxelwise data). For such cases normative model estimation can be paralellised across multiple compute nodes. This involves splitting the response matrix into a set of batches, each of a specified size, i.e.: 
+Normative model estimation is typically quite computationally expensive, especially for large datasets. This is exacerbated by large datasets (e.g. voxelwise data). For such cases normative model estimation can be paralellised across multiple compute nodes which can be achieved using the ``normative_parallel.py`` script. This involves splitting the response matrix into a set of batches, each of a specified size, i.e.: 
 
 [[images/nm_parallel.png]]
+
+Each of these are then submitted to a cluster and reassembled once the cluster jobs have been completed. The following code snippet illustrates this procedure: 
+
+```
+asd
+```
 
 ## References 
 
