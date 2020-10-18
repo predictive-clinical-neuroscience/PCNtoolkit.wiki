@@ -108,7 +108,9 @@ The same can be achieved from the command line, using te ``-f`` argument, for ex
 
 ### Paralellizing the operations to speed things up
 
-Normative model estimation is typically quite computationally expensive, especially for large datasets. Therefore 
+Normative model estimation is typically quite computationally expensive, especially for large datasets. This is exacerbated by large datasets (e.g. voxelwise data). For such cases normative model estimation can be paralellised across multiple compute nodes. This involves splitting the response matrix into a set of batches, each of a specified size, i.e.: 
+
+[images/nm_parallel.png]
 
 ## References 
 
