@@ -117,11 +117,16 @@ Each of these are then submitted to a cluster and reassembled once the cluster j
 ```
 from pcntoolkit.normative_parallel import execute_nm, collect_nm, delete_nm
 
-execute_nm(tdir, python_path, normative_path, job_name, cov_file_par, 
-           resp_file_par, batch_size, memory, duration, cluster_spec=cluster, 
+# fit the model using the cluster
+normative_path = '/home/preclineu/andmar/sfw/PCNtoolkit/pcntoolkit/normative.py'
+python_path = '/home/preclineu/andmar/sfw/anaconda3/envs/py36/bin/python'
+ 
+execute_nm(tdir, python_path, normative_path, job_name, cov_file_par, \
+           resp_file_par, batch_size, memory, duration, cluster_spec=cluster, \
            cv_folds=2, log_path=tdir, binary=bin_flag)
 
-# to be run after qsub jobs complete
+# wait until jobs complete ... 
+
 #collect_nm(tdir, job_name, collect=True, binary=bin_flag)
 #delete_nm(tdir, binary=bin_flag)
 ```
