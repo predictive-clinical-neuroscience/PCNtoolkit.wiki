@@ -117,21 +117,29 @@ Each of these are then submitted to a cluster and reassembled once the cluster j
 ```
 from pcntoolkit.normative_parallel import execute_nm, collect_nm, delete_nm
 
-# fit the model using the cluster
-normative_path = '/home/preclineu/andmar/sfw/PCNtoolkit/pcntoolkit/normative.py'
-python_path = '/home/preclineu/andmar/sfw/anaconda3/envs/py36/bin/python'
- 
-execute_nm(tdir, python_path, normative_path, job_name, cov_file_par, \
-           resp_file_par, batch_size, memory, duration, cluster_spec=cluster, \
-           cv_folds=2, log_path=tdir, binary=bin_flag)
+# General config parameters
+normative_path = '/<path-to-my>/pcntoolkit/normative.py'
+python_path='/<path-to-my>/bin/python'
+working_dir = '/<where-results-will-be_stored>/'
+log_dir = '/<where-logs-will-be_stored>/'
+
+# cluster paramateters
+job_name = 'nm_demo'   # name for the cluster job 
+batch_size = 10        # number of models (e.g. voxels) per batch
+memory = '4gb'         # memory required
+duration = '01:00:00'  # walltime
+cluster = 'torque'
+
+# fit the model. Specifying binary=True means results will be stored in .pkl format
+execute_nm(working_dir, python_path, normative_path, job_name, cov_file.txt, \
+           resp_file.pkl, batch_size, memory, duration, cluster_spec=cluster, \
+           cv_folds=2, log_path=log_dir, binary=True)
 
 # wait until jobs complete ... 
 
-#collect_nm(tdir, job_name, collect=True, binary=bin_flag)
-#delete_nm(tdir, binary=bin_flag)
+# reassemble results 
+collect_nm(tdir, job_name, collect=True, binary=True)
+
+# remove temporary files
+delete_nm(tdir, binary=True)
 ```
-
-## References 
-
-[Marquand et al 2016](https://www.sciencedirect.com/science/article/pii/S0006322316000020)
-[Kia et al 2020](https://arxiv.org/abs/2005.12055) 
