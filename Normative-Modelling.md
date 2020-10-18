@@ -46,7 +46,7 @@ The following estimation algorithms are supported
 **Table 1:** Estimation algorithms
 key value | Description | Reference 
 ----------|-------------|------------
-gpr | Gaussian Process Regression | [Marquand et al 2016](https://www.sciencedirect.com/science/article/pii/S0006322316000020)
+gpr (default) | Gaussian Process Regression | [Marquand et al 2016](https://www.sciencedirect.com/science/article/pii/S0006322316000020)
 hbr | Hierarchical Bayesian Regression | [Kia et al 2020](https://arxiv.org/abs/2005.12055) 
 blr | Bayesian Linear Regression | [Huertas et al 2017](https://www.sciencedirect.com/science/article/pii/S1053811917306560) 
 np | Neural Processes | [Kia et al 2018](https://arxiv.org/abs/1812.04998)
