@@ -89,11 +89,23 @@ estimate("cov_train.txt", "resp_train.nii.gz", maskfile="mask.nii.gz", \
          testresp="resp_test.nii.gz", testcov="cov_test.txt", alg="blr")
 ```
 
-The estimate function does all these operations in a single step. In some cases it may be desirable to separate these steps. For example, if a normative model has been estimated on a large dataset, it may be desirable to save the model before applying it to a new dataset (e.g. from a a different site). That can also be achieved using the ```func``` argument. For example, using the following code snippet: 
+The estimate function does all these operations in a single step. In some cases it may be desirable to separate these steps. For example, if a normative model has been estimated on a large dataset, it may be desirable to save the model before applying it to a new dataset (e.g. from a a different site). For example, the following code snippet will first fit a model, then apply it to a set of dummy covariates so that the normative model can be plotted 
 
 ```
-still to come
+from normative import estimate, predict
+
+# fit a normative model, using training covariates and responses
+# then apply to test dataset. Saved with file suffix '_estimate'
+estimate(cov_file_tr, resp_file_tr, testresp=resp_file_te, \
+         testcov=cov_file_te, alg='blr', optimizer = 'powell', \
+         savemodel=True, standardize = False)
+
+# make predictions on a set of dummy covariates (with no responses)
+# Saved with file suffix '_predict'
+yhat, s2 = predict(cov_file_dummy)
 ```
+The same can be achieved from the command line, using te ``-f`` argument, for example, by specifying ``-f predict``.
+
 ### Paralellizing the operations to speed things up
 
 Normative model estimation is typically quite computationally expensive, especially for large datasets. Therefore 
