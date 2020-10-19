@@ -12,7 +12,7 @@ Welcome! This toolkit is is designed for multi-purpose tasks in clinical neuroim
 
 **Hierarchical Bayesian regression**
 
-[Kia et al 2020](https://arxiv.org/abs/2005.12055). The 23rd *Medical Image Computing and Computer Assisted Intervention* conference.
+[Kia et al 2020](https://arxiv.org/abs/2005.12055). The 23rd *Medical Image Computing and Computer Assisted Intervention (MICCAI)* conference.
 
 **Trend surface modelling and Bayesian linear regression**
 
