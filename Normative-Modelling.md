@@ -58,7 +58,7 @@ Note that keyword arguments can also be specified from the command line to offer
 # python normative.py -c cov.txt -k 5 -a blr resp.txt standardize=False savemodel=True
 ```
 
-A full set of keyword arguments is provided in the table below. At a minimum, a set of responses and covariates must be provided and either the number of cross-validation folds or test covariates.
+A full set of keyword arguments is provided in the table below. At a minimum, a set of responses and covariates must be provided and either the corresponding number of cross-validation folds or a set of test covariates.
 
 **Table 2:** Keywords and command line arguments
 keyword | Command line shortcut | Description
