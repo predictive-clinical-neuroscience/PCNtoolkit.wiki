@@ -14,6 +14,6 @@ Welcome! This toolkit is is designed for multi-purpose tasks in clinical neuroim
 
 [Kia et al 2020](https://arxiv.org/abs/2005.12055). The 23rd *Medical Image Computing and Computer Assisted Intervention* conference.
 
-** Trend surface modelling and Bayesian linear regression**
+**Trend surface modelling and Bayesian linear regression**
 
 [Huertas et al 2017](https://www.sciencedirect.com/science/article/pii/S1053811917306560) A Bayesian spatial model for neuroimaging data based on biologically informed basis functions. *NeuroImage* 161 p. 134-148
