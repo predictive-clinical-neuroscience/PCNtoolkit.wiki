@@ -108,7 +108,7 @@ For further information, see the [developer documentation](https://amarquand.git
 
 ### Paralellising estimation to speed things up
 
-Normative model estimation is typically quite computationally expensive, especially for large datasets. This is exacerbated by large datasets (e.g. voxelwise data). For such cases normative model estimation can be paralellised across multiple compute nodes which can be achieved using the ``normative_parallel.py`` script. This involves splitting the response matrix into a set of batches, each of a specified size, i.e.: 
+Normative model estimation is typically quite computationally expensive, especially for large datasets. This is exacerbated by high-resolution data (e.g. voxelwise data). For such cases normative model estimation can be paralellised across multiple compute nodes which can be achieved using the ``normative_parallel.py`` script. This involves splitting the response matrix into a set of batches, each of a specified size, i.e.: 
 
 [[images/nm_parallel.png]]
 
