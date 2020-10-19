@@ -55,7 +55,7 @@ rfa | Random Feature Approximation | [Rahimi and Recht 2007](https://people.eecs
 Note that keyword arguments can also be specified from the command line to offer additional flexibility. For example, the following command will fit a normative model to the same data, but without standardizing the data first and additionally writing out model coefficients (this is not done by default because they can use a lot of disk space). 
 
 ```
-# python normative.py -c cov.txt -k 5 -a "blr" resp.txt standardize=False savemodel=True
+# python normative.py -c cov.txt -k 5 -a blr resp.txt standardize=False savemodel=True
 ```
 
 A full set of keyword arguments is provided in the table below. At a minimum, a set of responses and covariates must be provided and either the number of cross-validation folds or test covariates.
