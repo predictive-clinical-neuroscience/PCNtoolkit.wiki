@@ -104,6 +104,7 @@ estimate(cov_file_tr, resp_file_tr, testresp=resp_file_te, \
 # Saved with file suffix '_predict'
 yhat, s2 = predict(cov_file_dummy)
 ```
+For further information, see the [developer documentation](https://amarquand.github.io/PCNtoolkit/doc/build/html/modindex.html#module-normative)
 The same can be achieved from the command line, using te ``-f`` argument, for example, by specifying ``-f predict``.
 
 ### Paralellising estimation to speed things up
