@@ -14,9 +14,11 @@ squeue -j  <job_id> -o " %.4C %.10m %L"
 scancel <job_id>
 
 # Hostname of node running Jupyter
+
 ## Method 1
 import socket
 socket.gethostname()
+
 ## Method 2
 !hostname
 ```
