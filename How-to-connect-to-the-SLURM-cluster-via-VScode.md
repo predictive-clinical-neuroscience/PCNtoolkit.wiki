@@ -142,6 +142,6 @@ export PYTENSOR_FLAGS="cxx=$(find $CONDA_PREFIX -name 'x86_64-conda-linux-gnu-g+
 EOF
 ```
 
-Cool tip: your jupyter notebook kernels also run in the compute node (in which you have requested enough RAM, at least I expect more than 4 GB)
+Cool tip: your jupyter notebook kernels also run in the compute node (in which you have requested enough RAM, at least I expect more than the 4 GB that the login node has)
 
 # TODO for VS code lovers: How to connect via tunnel without using [VNC for graphic desktop](https://hpc.dccn.nl/docs/cluster_howto/access-internal.html) but VS Code
