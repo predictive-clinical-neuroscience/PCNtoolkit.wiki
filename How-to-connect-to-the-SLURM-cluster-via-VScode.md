@@ -102,7 +102,7 @@ Now you can test your setup by running `ssh dccn`.
 </details>
 
 The issues with this method are: 
-1. You only connect to a login node asking the default very low 4GB RAM (that's is almost the RAM my windows XP PC had in the 2010s). This leads many times to issues when you reach the max RAM: the jupyter kernel dies or pylance stops. 
+1. You only connect to a login node that has the default 4GB RAM, which are quite low. This leads to issues when you reach the max RAM e.g., the jupyter kernel dies or pylance stops. 
 2. Another issue is that the SSH connection drops also many times, i have not figured why (even though I want, I cant easily as vscode just crashes). Even if I close VS code and try again, I still cannot connect or the connection takes ages to establish. 
 
 That is why I suggest the method I describe below, which allows you to request more than 4 GB RAM:
