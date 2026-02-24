@@ -1,5 +1,6 @@
 ### General ###
 
+```bash
 # Start interactive bash (srun = interactive, sbatch = batch job)
 srun --mem=4G --cpus-per-task=2 --time=71:00:00 --pty bash
 
@@ -15,9 +16,11 @@ scancel <job_id>
 # Hostname of node running Jupyter
 import socket
 socket.gethostname()
+```
 
 ### Login Node ###
 
+```bash
 # Watch live RAM
 watch -n 1 "cat /sys/fs/cgroup/user.slice/user-$(id -u).slice/memory.current"
 
@@ -26,12 +29,14 @@ cat /sys/fs/cgroup/user.slice/user-$(id -u).slice/memory.max
 
 # Last 50 errors (e.g., Pylance/Jupyter crashes)
 dmesg | tail -50
-
+```
 
 ### Stijn's jupyter guide ###
 
+```bash
 # Submit Jupyter job
 sbatch jupyter_ptk-dev.sh
 
 # Watch Jupyter job output (Replace job id)
 watch -n 1 cat jupyter-<job_id>.out
+```
