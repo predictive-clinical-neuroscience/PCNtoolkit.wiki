@@ -144,7 +144,7 @@ EOF
 
 Cool tip: your jupyter notebook kernels also run in the compute node (in which you have requested enough RAM, at least I expect more than the 4 GB that the login node has)
 
-# Method 3: Loran's magic
+# Method 3: Via SSH tunnel (downloading vs code in the cluster)
 Running a full VSCode instance on the cluster
 1. Open a browser within TigerVNC and go to https://code.visualstudio.com/Download and download the x64 .tar.gz archive.
 2. Unpack the archive and place the VSCode-linux-x64 folder it contains in a convenient location.
