@@ -144,4 +144,19 @@ EOF
 
 Cool tip: your jupyter notebook kernels also run in the compute node (in which you have requested enough RAM, at least I expect more than the 4 GB that the login node has)
 
+# Method 3: Loran's magic
+Running a full VSCode instance on the cluster
+1. Open a browser within TigerVNC and go to https://code.visualstudio.com/Download and download the x64 .tar.gz archive.
+2. Unpack the archive and place the VSCode-linux-x64 folder it contains in a convenient location.
+3. If you’d like to run VSCode with more than one core and/or more than 4GB of RAM, start an interactive job through sbash.
+4. Once inside your interactive job, navigate to the VSCode-linux-x64 folder and run ./code to start VSCode.
+5. After VSCode has started, you should be able to navigate to any desired folder, install extensions (e.g. for Python and Jupyter), select which Python kernel you’d like to execute code with, et cetera.
+
+Running a VSCode server on the cluster and connecting to it from your local machine
+1. Open a browser within TigerVNC and go to https://code.visualstudio.com/Download and download the x64 CLI (command line interface) archive.
+2. Unpack the archive and place the code binary it contains in a convenient location.
+3. If you’d like to run the binary with more than one core and/or more than 4GB of RAM, start an interactive job through sbash.
+4. Once inside your interactive job, navigate to where you saved code and run ./code tunnel to start the VSCode server.
+5. The server will ask you to authenticate via a GitHub or Microsoft account. Select one and follow the instructions.
+6. After authentication, the server will spit out a URL ([https://vscode.dev/…](https://vscode.dev/%E2%80%A6)). You can either 1) copy and paste it into a browser on your local machine to access the server from your browser, or 2) ignore it and install the “Remote - Tunnels” extension in your local VSCode instance. This second option will also ask you to log in via GitHub or Microsoft. After that, you can select the VSCode server and connect to it.
 # TODO for VS code lovers: How to connect via tunnel without using [VNC for graphic desktop](https://hpc.dccn.nl/docs/cluster_howto/access-internal.html) but VS Code
