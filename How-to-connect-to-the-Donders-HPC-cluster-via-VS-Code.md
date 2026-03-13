@@ -14,13 +14,13 @@ The first step is to connect to a login node. This gives you 4 GB of memory (RAM
 
 You can connect to the login node in two ways:
 
-### 1. Method 1: SSH with PuTTY and TigerVNC
+### Method 1: SSH with PuTTY and TigerVNC
 
 This method uses **PuTTY**, a lightweight SSH client for Windows that allows you to securely connect to remote computers from a terminal, together with **TigerVNC**, a remote desktop application that lets you view and control a graphical session on the cluster.
 
 You can find detailed instructions in the [HPC wiki](https://hpc.dccn.nl/docs/cluster_howto/access-internal.html).
 
-### 2. Method 2: SSH with VS Code
+### Method 2: SSH with VS Code
 
 Follow **part 1.1** from Stijn's guide to set up SSH access with VS Code:  
 https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#11-setup-a-public-and-private-key-pair-for-ssh-access-
