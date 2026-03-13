@@ -6,6 +6,8 @@ Here you can find a simple diagram that shows the steps to connect to the cluste
 
 ![Cluster connection diagram](images/cluster_diagram.png)
 
+*Fig. 1: steps to connect to the cluster*
+
 Let's go through these steps one by one:
 
 ## Step 1: Connect to the **login node**
@@ -16,15 +18,13 @@ You can connect to the login node in two ways:
 
 ### Method 1: SSH with PuTTY and TigerVNC
 
-This method uses *PuTTY*, a lightweight SSH client for Windows that allows you to securely connect to remote computers from a terminal, together with *TigerVNC*, a remote desktop application that lets you view and control a graphical session on the cluster.
-
 You can find detailed instructions in the [HPC wiki](https://hpc.dccn.nl/docs/cluster_howto/access-internal.html).
+
+This method uses *PuTTY*, a lightweight SSH client for Windows that allows you to securely connect to remote computers from a terminal, together with *TigerVNC*, a remote desktop application that lets you view and control a graphical session on the cluster.
 
 ### Method 2: SSH with VS Code
 
 Follow [Part 1.1](https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#11-setup-a-public-and-private-key-pair-for-ssh-access-) from Stijn's guide to set up SSH access with VS Code.
-
-
 
 ## Step 2: Start an interactive job on a compute node
 
