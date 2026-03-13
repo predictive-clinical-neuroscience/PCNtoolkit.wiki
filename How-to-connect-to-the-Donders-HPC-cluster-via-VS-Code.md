@@ -8,7 +8,7 @@ Here you can find a simple diagram that shows the steps to connect to the cluste
 
 Let's go through these steps one by one.
 
-## Step 1: Connect to a login node of the HPC cluster
+## Step 1: Connect to the **login node** (the entry point to the cluster)
 
 The first step is to connect to a login node. This gives you 4 GB of memory (RAM).
 
@@ -27,9 +27,11 @@ https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file
 
 
 
-## Step 2: Connect to an interactive node of the HPC cluster
+## Step 2: Start a job on a **compute node** (interactive job)
 
-Connecting to the login node might be enough for small tasks, but not for heavier operations. For example, if you run a Jupyter Notebook that loads or processes large datasets, the login node may not have enough RAM and crash. In such cases, I recommend taking one extra step and connecting to an interactive node, where you can request more memory and more CPU cores.<sup>1</sup>
+Connecting to the login node might be enough for small tasks, but not for heavier operations. For example, if you run a Jupyter Notebook that loads or processes large datasets, the login node may not have enough RAM and crash.
+
+In such cases, the usual workflow is to start a job on a **compute node**. Here we are going to show how to start an **interactive job** in the compute node where you can request more memory and more CPU cores.<sup>1</sup>
 
 ### Method 1: Loran's method (Recommended)
 
