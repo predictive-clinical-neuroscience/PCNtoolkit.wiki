@@ -1,6 +1,6 @@
 PCNtoolkit runs complex models (e.g., Hierarchical Bayesian Regression) on large datasets, so it often needs a lot of computational power. For this reason, using an HPC cluster can be very useful.
 
-Here I describe all the different ways you can log in to the Donders HPC cluster. Our only requirement is that we are going to use VS Code (yes, I like VS Code a lot).
+Here we describe all the different ways you can log in to the Donders HPC cluster. Our only requirement is that we are going to use VS Code (yes, we like VS Code a lot).
 
 Here you can find a simple diagram that shows the steps to connect to the cluster:
 
@@ -10,7 +10,7 @@ Let's go through these steps one by one.
 
 ## Step 1: Connect to the **login node** (the entry point to the cluster)
 
-The first step is to connect to a login node. This gives you 4 GB of memory (RAM).
+The first step is to connect to a login node. The login node is just an entry point to the cluster and for this reason it always gives you 4 GB of memory (RAM).
 
 You can connect to the login node in two ways:
 
@@ -22,7 +22,7 @@ You can find detailed instructions in the [HPC wiki](https://hpc.dccn.nl/docs/cl
 
 ### Method 2: SSH with VS Code
 
-Follow **part 1.1** from Stijn's guide to set up SSH access with VS Code:  
+Follow **Part 1.1** from Stijn's guide to set up SSH access with VS Code:  
 https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#11-setup-a-public-and-private-key-pair-for-ssh-access-
 
 
@@ -31,7 +31,7 @@ https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file
 
 Connecting to the login node might be enough for small tasks, but not for heavier operations. For example, if you run a Jupyter Notebook that loads or processes large datasets, the login node may not have enough RAM and crash.
 
-In such cases, the usual workflow is to start a job on a **compute node**. Here we are going to show how to start an **interactive job** in the compute node where you can request more memory and more CPU cores.<sup>1</sup>
+In such cases, the usual workflow is to start a job on a **compute node**, while you are connected in the login node. Here we are going to show how to start an **interactive job** in the compute node where you can request more memory and more CPU cores (now this is real power 🚀).<sup>1</sup>
 
 ### Method 1: Loran's method (Recommended)
 
@@ -39,34 +39,22 @@ With this method, you can either run **VS Code on the cluster** inside the Tiger
 
 #### VS Code on the cluster 
 
-Open a browser inside TigerVNC and go to https://code.visualstudio.com/Download. Download the x64 .tar.gz archive.
-
-Unpack the archive and place the VSCode-linux-x64 folder in a convenient location.
-
-Request more RAM, cores with an interactive job through `sbash`: e.g., sbash  --time=72:00:00 --mem=32GB
-
-Once you are inside your interactive job, navigate to the VSCode-linux-x64 folder and run `./code` to start VS Code.
-
-After VS Code starts, you should be able to navigate to any folder you want, and run both jupyter and python code in the interactive job
+1. Open a browser inside TigerVNC and go to https://code.visualstudio.com/Download. Download the x64 .tar.gz archive.
+2. Unpack the archive and place the VSCode-linux-x64 folder in a convenient location.
+3. Request more RAM, cores with an interactive job through `sbash`: e.g., `sbash  --time=72:00:00 --mem=32GB`.
+4. Once you are inside your interactive job, navigate to the VSCode-linux-x64 folder and run `./code` to start VS Code. After VS Code starts, you should be able to navigate to any folder you want, and run both jupyter and python code in the interactive job
 
 #### VS Code on your local computer
 
-Open a browser inside TigerVNC and go to https://code.visualstudio.com/Download. Download the x64 CLI archive.
+1. Open a browser inside TigerVNC and go to https://code.visualstudio.com/Download. Download the x64 CLI archive.
+2. Unpack the archive and place the `code` binary in a convenient location.
+3. Request more RAM, cores with an interactive job through `sbash`: e.g., `sbash  --time=72:00:00 --mem=32GB`. Once you are inside your interactive job, navigate to where you saved `code` and run `./code tunnel` to start the VS Code server.
+4. The server will ask you to authenticate with a GitHub or Microsoft account. Select one and follow the instructions. After authentication, the server will give you a URL (`https://vscode.dev/...`). You can either:
 
-Unpack the archive and place the `code` binary in a convenient location.
+    - Copy and paste it into a browser on your local machine to access the server from your browser.
+    - Ignore it and install the **Remote - Tunnels** extension in your local VS Code instance.
 
-Request more RAM, cores with an interactive job through `sbash`: e.g., sbash  --time=72:00:00 --mem=32GB
-
-Once you are inside your interactive job, navigate to where you saved `code` and run `./code tunnel` to start the VS Code server.
-
-The server will ask you to authenticate with a GitHub or Microsoft account. Select one and follow the instructions.
-
-After authentication, the server will give you a URL (`https://vscode.dev/...`). You can either:
-
-1. Copy and paste it into a browser on your local machine to access the server from your browser.
-2. Ignore it and install the **Remote - Tunnels** extension in your local VS Code instance.
-
-The second option will also ask you to log in with GitHub or Microsoft. After that, you can select the VS Code server and connect to it.
+    The second option will also ask you to log in with GitHub or Microsoft. After that, you can select the VS Code server and connect to it.
 
 ### Method 2: TG method
 
