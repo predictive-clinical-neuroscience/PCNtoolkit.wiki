@@ -4,7 +4,7 @@ In this tutorial, we describe all the different ways you can log in to the Donde
 
 Here you can find a simple diagram that shows the steps to connect to the cluster:
 
-![Cluster connection diagram](images/cluster_diagram.png)
+![Cluster connection diagram](images/cluster_diagram.jpeg)
 
 Let's go through these steps one by one:
 
@@ -26,7 +26,7 @@ Follow [Part 1.1](https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?
 
 
 
-## Step 2: Start a job on a **compute node** (interactive job)
+## Step 2: Start an interactive job on a compute node
 
 Connecting to the login node might be enough for small tasks, but not for heavier operations. For example, if you run a Jupyter Notebook that loads or processes large datasets, the login node may not have enough RAM and crash.
 
