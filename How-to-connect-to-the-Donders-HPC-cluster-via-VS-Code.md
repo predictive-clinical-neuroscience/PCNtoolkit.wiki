@@ -7,6 +7,7 @@ Here you can find a simple diagram that shows the steps to connect to the cluste
 ![Cluster connection diagram](images/cluster_diagram.png)
 
 *Fig. 1: steps to connect to the cluster*
+<br/><br/>
 
 Let's go through these steps one by one:
 
