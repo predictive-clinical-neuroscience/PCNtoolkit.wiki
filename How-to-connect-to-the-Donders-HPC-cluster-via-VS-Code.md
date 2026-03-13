@@ -32,7 +32,7 @@ Connecting to the login node might be enough for small tasks, but not for heavie
 
 In such cases, the usual workflow is to start a job on a **compute node**, while you are connected in the login node. Here we are going to show how to start an **interactive job** in the compute node where you can request more memory and more CPU cores (now this is real power 🚀).<sup>1</sup>
 
-### Method 1: Loran's method (Recommended)
+### Method 1: Native VS Code (aka Loran's method) (Recommended)
 
 With this method, you can either run **VS Code on the cluster** inside the TigerVNC graphical session, or use **VS Code on your local computer** to connect to the cluster via a tunnel. Since TigerVNC can be slow over long distances, the second option is recommended when working from another institute (for example in the USA) far away from the Donders and accessing the Donders HPC cluster.
 
@@ -56,7 +56,7 @@ With this method, you can either run **VS Code on the cluster** inside the Tiger
 
     The second option will also ask you to log in with GitHub or Microsoft. After that, you can select the VS Code server and connect to it.
 
-### Method 2: TG method
+### Method 2: VS Code in Apptainer (aka TG's method)
 
 See the steps in the [HPC wiki](https://hpc.dccn.nl/docs/cluster_howto/ide-vscode.html).
 
@@ -64,7 +64,7 @@ Cool tip: in step 2, when you run `sbash`, you can request more RAM, for example
 
 To put it simply, this method launches VS Code from inside an Apptainer container that provides the dependencies VS Code needs to run. The container includes conda (yay! 🎉), but it misses other dependencies such as the `make` command, which PCNtoolkit contributors may need to build the website or set up their virtual environment. It also misses the `g++` packages which are required by PyTensor for C/C++ compilation. This matters for the HBR models, because without them HBR runs very slowly.
 
-### Method 3: Stijn's method
+### Method 3: VS Code Jupyter-only (aka Stijn's method)
 
 **Note:** This method only allows you to run **Jupyter notebooks** on the cluster from within VS Code. It does *not* work for running python code (the files that end with .py).
 
