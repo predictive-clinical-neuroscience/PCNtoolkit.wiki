@@ -21,7 +21,7 @@ Connecting to the login node might be enough for small tasks, but not for heavie
 
 ## Step 2: Connect to an interactive node of the HPC cluster
 
-### Method 1: Loran's method
+### Method 1: Loran's method (Recommended)
 
 #### Running VS Code on the cluster 
 
