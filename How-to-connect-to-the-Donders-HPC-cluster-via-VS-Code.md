@@ -72,6 +72,6 @@ https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode
 
 <sup>1</sup> Another way to run computationally heavy tasks is to submit jobs to compute nodes. You can run many jobs in parallel, and you only get the results after they finish. This is a **non-interactive** session, because you do not see the output while the job is running.
 
-This tutorial focuses on **interactive** sessions instead. This means you run code from VS Code as if you were working on your own computer, but with the computing power of the HPC cluster. You can see the output in the terminal immediately, edit your scripts, for example with GitHub Copilot, and rerun them right away.
+This tutorial focuses on **interactive** sessions instead. This means you use VS Code as if you were working on your own computer, but with the computing power of the HPC cluster. You can edit and run your Jupyter notebooks or Python scripts, see the output immediately, and use AI with GitHub Copilot.
 
 
