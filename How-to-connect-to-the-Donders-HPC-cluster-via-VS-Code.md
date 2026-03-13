@@ -1,6 +1,6 @@
 PCNtoolkit runs complex models (e.g., Hierarchical Bayesian Regression) on large datasets, so it often needs a lot of computational power. For this reason, using an HPC cluster can be very useful.
 
-Let me briefly share my experience with the cluster. I hope this saves you some of the hassle I had to go through. My only requirement is that I want to use VS Code (yes, I like VS Code a lot).
+Here I describe all the different ways you can log in to the Donders HPC cluster. Our only requirement is that we are going to use VS Code (yes, I like VS Code a lot).
 
 Here you can find a simple diagram that shows the steps to connect to the cluster:
 
@@ -17,9 +17,9 @@ You can connect to the login node in two ways:
 1. Method 1: see the HPC wiki.
 2. Method 2: https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode
 
-Connecting to the login node might be enough for small tasks, but not for heavier operations. For example, if you run a Jupyter notebook that loads or processes large datasets, the login node may not have enough resources. In such cases, I recommend taking one extra step and connecting to an interactive node, where you can request more memory and more CPU cores.[^1]
+Connecting to the login node might be enough for small tasks, but not for heavier operations. For example, if you run a Jupyter Notebook that loads or processes large datasets, the login node may not have enough RAM and crash. In such cases, I recommend taking one extra step and connecting to an interactive node, where you can request more memory and more CPU cores.<sup>1</sup>
 
-## Step 2: Connect to an interactive node
+## Step 2: Connect to an interactive node of the HPC cluster
 
 ### Method 1: Loran's method
 
@@ -70,7 +70,7 @@ https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode
 
 ---
 
-[^1]: Another way to run computationally heavy tasks is to submit jobs to compute nodes. You can run many jobs in parallel, and you only get the results after they finish. This is a **non-interactive** session, because you do not see the output while the job is running.
+<sup>1</sup> Another way to run computationally heavy tasks is to submit jobs to compute nodes. You can run many jobs in parallel, and you only get the results after they finish. This is a **non-interactive** session, because you do not see the output while the job is running.
 
 This tutorial focuses on **interactive** sessions instead. This means you run code from VS Code as if you were working on your own computer, but with the computing power of the HPC cluster. You can see the output in the terminal immediately, edit your scripts, for example with GitHub Copilot, and rerun them right away.
 
