@@ -1,4 +1,4 @@
-PCNtoolkit runs complex models such as HBR on large datasets, so it often needs a lot of computational power. For this reason, using an HPC cluster can be very useful.
+PCNtoolkit runs complex models (e.g., Hierarchical Bayesian Regression) on large datasets, so it often needs a lot of computational power. For this reason, using an HPC cluster can be very useful.
 
 Let me briefly share my experience with the cluster. I hope this saves you some of the hassle I had to go through. My only requirement is that I want to use VS Code (yes, I like VS Code a lot).
 
