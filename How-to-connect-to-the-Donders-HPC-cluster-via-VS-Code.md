@@ -76,9 +76,15 @@ To put it simply, this method launches VS Code from inside an Apptainer containe
 
 ### Method 3: Stijn's method
 
-This method is only for running cluster Jupyter notebooks inside VS Code, not `.py` files.
+**Note:** This method only allows you to run **Jupyter notebooks** on the cluster from within VS Code. It does **not** work for running `.py` scripts directly.
 
-https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode
+Follow **Part 1.2** and **Part 2** of Stijn's guide to start a Jupyter session on the cluster and obtain the URL that VS Code will use as the notebook kernel:
+
+- Part 1.2 (create a job submission script):  
+  https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#12-create-a-job-submission-script  
+
+- Part 2 (steps to run each time):  
+  https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#part-2-you-should-do-this-every-time
 
 ---
 
