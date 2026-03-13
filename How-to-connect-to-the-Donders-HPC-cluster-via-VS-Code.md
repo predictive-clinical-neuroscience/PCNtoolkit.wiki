@@ -1,14 +1,14 @@
-PCNtoolkit runs complex models (e.g., Hierarchical Bayesian Regression) on large datasets, so it often needs a lot of computational power. For this reason, using an HPC cluster can be very useful.
+PCNtoolkit runs complex models (e.g., Hierarchical Bayesian Regression (HBR)) on large datasets, so it often needs a lot of computational power. For this reason, using an HPC cluster can be very useful.
 
-Here we describe all the different ways you can log in to the Donders HPC cluster. Our only requirement is that we are going to use VS Code (yes, we like VS Code a lot).
+In this tutorial, we describe all the different ways you can log in to the Donders HPC cluster. Our only requirement is that we are going to use VS Code (yes, we like VS Code a lot).
 
 Here you can find a simple diagram that shows the steps to connect to the cluster:
 
 ![Cluster connection diagram](images/cluster_diagram.png)
 
-Let's go through these steps one by one.
+Let's go through these steps one by one:
 
-## Step 1: Connect to the **login node** (the entry point to the cluster)
+## Step 1: Connect to the **login node**
 
 The first step is to connect to a login node. The login node is just an entry point to the cluster and for this reason it always gives you 4 GB of memory (RAM).
 
@@ -16,14 +16,13 @@ You can connect to the login node in two ways:
 
 ### Method 1: SSH with PuTTY and TigerVNC
 
-This method uses **PuTTY**, a lightweight SSH client for Windows that allows you to securely connect to remote computers from a terminal, together with **TigerVNC**, a remote desktop application that lets you view and control a graphical session on the cluster.
+This method uses *PuTTY*, a lightweight SSH client for Windows that allows you to securely connect to remote computers from a terminal, together with *TigerVNC*, a remote desktop application that lets you view and control a graphical session on the cluster.
 
 You can find detailed instructions in the [HPC wiki](https://hpc.dccn.nl/docs/cluster_howto/access-internal.html).
 
 ### Method 2: SSH with VS Code
 
-Follow **Part 1.1** from Stijn's guide to set up SSH access with VS Code:  
-https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#11-setup-a-public-and-private-key-pair-for-ssh-access-
+Follow [Part 1.1](https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#11-setup-a-public-and-private-key-pair-for-ssh-access-) from Stijn's guide to set up SSH access with VS Code.
 
 
 
@@ -39,17 +38,18 @@ With this method, you can either run **VS Code on the cluster** inside the Tiger
 
 #### VS Code on the cluster 
 
-1. Open a browser inside TigerVNC and go to https://code.visualstudio.com/Download. Download the x64 .tar.gz archive.
-2. Unpack the archive and place the VSCode-linux-x64 folder in a convenient location.
-3. Request more RAM, cores with an interactive job through `sbash`: e.g., `sbash  --time=72:00:00 --mem=32GB`.
-4. Once you are inside your interactive job, navigate to the VSCode-linux-x64 folder and run `./code` to start VS Code. After VS Code starts, you should be able to navigate to any folder you want, and run both jupyter and python code in the interactive job
+1. Go to https://code.visualstudio.com/Download. Download the *x64 .tar.gz* archive.
+2. Unpack the archive and place the *VSCode-linux-x64* folder in a convenient location.
+3. Request more RAM and/or cores with an interactive job through `sbash`: e.g., `sbash --mem=32GB --cpus-per-task=2`.
+4. Once you are inside your interactive job, navigate to the *VSCode-linux-x64* folder and run `./code` to start VS Code. After VS Code starts, you should be able to navigate to any folder you want, and run both Jupyter notebooks and python code in your interactive job.
 
 #### VS Code on your local computer
 
-1. Open a browser inside TigerVNC and go to https://code.visualstudio.com/Download. Download the x64 CLI archive.
+1. Go to https://code.visualstudio.com/Download. Download the *x64 CLI* archive.
 2. Unpack the archive and place the `code` binary in a convenient location.
-3. Request more RAM, cores with an interactive job through `sbash`: e.g., `sbash  --time=72:00:00 --mem=32GB`. Once you are inside your interactive job, navigate to where you saved `code` and run `./code tunnel` to start the VS Code server.
-4. The server will ask you to authenticate with a GitHub or Microsoft account. Select one and follow the instructions. After authentication, the server will give you a URL (`https://vscode.dev/...`). You can either:
+3. Request more RAM and/or with an interactive job through `sbash`: e.g., `sbash --mem=32GB --cpus-per-task=2`.
+4. Once you are inside your interactive job, navigate to where you saved `code` and run `./code tunnel` to start the VS Code server.
+5. The server will ask you to authenticate with a GitHub or Microsoft account. Select one and follow the instructions. After authentication, the server will give you a URL (`https://vscode.dev/...`). You can either:
 
     - Copy and paste it into a browser on your local machine to access the server from your browser.
     - Ignore it and install the **Remote - Tunnels** extension in your local VS Code instance.
@@ -58,23 +58,17 @@ With this method, you can either run **VS Code on the cluster** inside the Tiger
 
 ### Method 2: TG method
 
-See the steps here: https://hpc.dccn.nl/docs/cluster_howto/ide-vscode.html
+See the steps in the [HPC wiki](https://hpc.dccn.nl/docs/cluster_howto/ide-vscode.html).
 
 Cool tip: in step 2, when you run `sbash`, you can request more RAM, for example `sbash --mem=32gb`.
 
-To put it simply, this method launches VS Code from inside an Apptainer container that provides the dependencies VS Code needs to run. The container includes conda (yay!), but it misses other dependencies such as the `make` command, which PCNtoolkit contributors may need to build the website or set up their virtual environment. It also misses the `g++` packages inside the container. These are required by PyTensor for C/C++ compilation. This matters for the HBR model, because without them HBR runs very slowly.
+To put it simply, this method launches VS Code from inside an Apptainer container that provides the dependencies VS Code needs to run. The container includes conda (yay! 🎉), but it misses other dependencies such as the `make` command, which PCNtoolkit contributors may need to build the website or set up their virtual environment. It also misses the `g++` packages which are required by PyTensor for C/C++ compilation. This matters for the HBR models, because without them HBR runs very slowly.
 
 ### Method 3: Stijn's method
 
-**Note:** This method only allows you to run **Jupyter notebooks** on the cluster from within VS Code. It does **not** work for running `.py` scripts directly.
+**Note:** This method only allows you to run **Jupyter notebooks** on the cluster from within VS Code. It does *not* work for running python code (the files that end with .py).
 
-Follow **Part 1.2** and **Part 2** of Stijn's guide to start a Jupyter session on the cluster and obtain the URL that VS Code will use as the notebook kernel:
-
-- Part 1.2 (create a job submission script):  
-  https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#12-create-a-job-submission-script  
-
-- Part 2 (steps to run each time):  
-  https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#part-2-you-should-do-this-every-time
+Follow from Stijn's guide [Part 1.2]( https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#12-create-a-job-submission-script ) to create a interactive job submission script and [Part 2](https://github.com/AuguB/guide_to_cluster_notebooks_on_vscode?tab=readme-ov-file#part-2-you-should-do-this-every-time) to obtain the URL that VS Code will use as the notebook kernel to run Jupyer in the cluster.  
 
 ---
 
