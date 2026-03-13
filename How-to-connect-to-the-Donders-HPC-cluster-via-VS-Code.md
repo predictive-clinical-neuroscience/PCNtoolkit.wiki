@@ -4,7 +4,7 @@ In this tutorial, we describe all the different ways you can log in to the Donde
 
 Here you can find a simple diagram that shows the steps to connect to the cluster:
 
-![Cluster connection diagram](images/cluster_diagram.jpeg)
+![Cluster connection diagram](images/cluster_diagram.[png])
 
 Let's go through these steps one by one:
 
