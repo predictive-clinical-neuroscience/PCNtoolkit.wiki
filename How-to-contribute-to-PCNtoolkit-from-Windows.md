@@ -2,12 +2,17 @@ PCNtoolkit supports Linux and MacOS. If you have Windows please install [WSL](ht
 
 If you are not able to install WSL, there is still possibility to contribute from Windows:
 
-**1. Install additional conda packages** required to compile C/C++ extensions (necessary to run Hierarchical Bayesian Regression (HBR) model):
+### 1. Install additional conda packages
+
 ```bash
 conda install -c conda-forge m2w64-toolchain libpython
 ```
 
-**2. Installing Make on Windows:** Windows does not come with Make pre-installed. Setting it up manually can be complicated, so we generally do not recommend using it directly on Windows. But if you still want to use `Make`, the easiest way is via [Git Bash](https://git-scm.com/install/windows). Here's how to install it for Git Bash:
+These are required to compile C/C++ extensions when you run a Hierarchical Bayesian Regression (HBR) model.
+
+### 2. Installing Make on Windows
+
+Windows does not come with Make pre-installed. Setting it up manually can be complicated, so we generally do not recommend using it directly on Windows. But if you still want to use `Make`, the easiest way is via [Git Bash](https://git-scm.com/install/windows). Here's how to install it for Git Bash:
 
 **Step 1: Download Make**
 
