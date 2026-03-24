@@ -1,3 +1,4 @@
+**Local steps**
 1. Bump version: Edit `pyproject.toml,` e.g., change version = "1.1.2" to version = "1.2.0" (or whatever the new version is).
 
 2. Edit `CHANGES ` file: Add major changes, minor changes and bug fixes.
@@ -8,15 +9,16 @@
 
 <img width="600" height="300" alt="Screenshot 2026-03-24 170015" src="https://github.com/user-attachments/assets/e750c418-783e-4633-ac34-9b12b353dabc" />
 
-
+**GitHub steps: GitHub release, website, Zenodo**
 4. Merge dev to master and then master back to dev.
 
-5. This merge to master triggers the webhook and rebuilds the stable website.
+5. This merge to master _triggers _the webhook and rebuilds the stable website.
 
 6. Create a [GitHub Release](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/releases/new): Here you can create a new tag that matches the released version (e.g., v1.2.0). Then paste the contents of the CHANGES file there too.
 
 7. This release triggers [Zenodo](https://zenodo.org/records/19206920), which creates a new publication.
 
+**PyPI steps**
 8. Build the Python package: Run `pip install build` and then `python -m build`. This creates dist/pcntoolkit-1.2.0.tar.gz and dist/pcntoolkit-1.2.0-py3-none-any.whl
 
 9. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*`. It will ask for your PyPI username and password (or API token).
