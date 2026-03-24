@@ -9,7 +9,9 @@
 
 <img width="600" height="300" alt="Screenshot 2026-03-24 170015" src="https://github.com/user-attachments/assets/e750c418-783e-4633-ac34-9b12b353dabc" />
 
+
 **GitHub steps: GitHub release, website, Zenodo**
+
 4. Merge dev to master and then master back to dev.
 
 5. This merge to master _triggers _the webhook and rebuilds the stable website.
@@ -19,6 +21,7 @@
 7. This release triggers [Zenodo](https://zenodo.org/records/19206920), which creates a new publication.
 
 **PyPI steps**
+
 8. Build the Python package: Run `pip install build` and then `python -m build`. This creates dist/pcntoolkit-1.2.0.tar.gz and dist/pcntoolkit-1.2.0-py3-none-any.whl
 
 9. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*`. It will ask for your PyPI username and password (or API token).
