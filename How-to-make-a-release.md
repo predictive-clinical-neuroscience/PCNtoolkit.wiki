@@ -8,7 +8,7 @@
 
 <img width="600" height="300" alt="Screenshot 2026-03-24 170015" src="https://github.com/user-attachments/assets/e750c418-783e-4633-ac34-9b12b353dabc" />
 
-<br/>
+<br/><br/>
 
 **GitHub steps: GitHub release, website, Zenodo**
 
@@ -19,6 +19,8 @@
 6. Create a [GitHub Release](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/releases/new): Here you can create a new tag that matches the released version (e.g., v1.2.0). Then paste the contents of the CHANGES file there too.
 
 7. This release triggers [Zenodo](https://zenodo.org/records/19206920), which creates a new publication.
+
+<br>
 
 **PyPI steps**
 
