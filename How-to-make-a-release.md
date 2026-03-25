@@ -26,5 +26,5 @@
 
 8. Build the Python package: Run `pip install build` and then `python -m build`. This creates dist/pcntoolkit-1.2.0.tar.gz and dist/pcntoolkit-1.2.0-py3-none-any.whl
 
-9. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*`. It will ask for your PyPI username and password (or API token).
+9. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*1.2.0*`. It will ask for your user's API token.
 
