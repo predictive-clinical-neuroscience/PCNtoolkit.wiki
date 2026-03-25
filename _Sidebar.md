@@ -1,5 +1,4 @@
 * [Home](Home)
-* [Normative Modelling](Normative-Modelling)
 * **Contributors guide**
   * [Software architecture](Software-architecture)
   * [How to contribute to PCNtoolkit from Windows](How-to-contribute-to-PCNtoolkit-from-Windows)
