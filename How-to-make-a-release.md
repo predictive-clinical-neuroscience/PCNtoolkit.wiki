@@ -14,7 +14,7 @@
 
 4. Merge dev to master and then master back to dev.
 
-5. This merge to master _triggers _the webhook and rebuilds the stable website.
+5. This merge to master _triggers_ the webhook and rebuilds the stable website.
 
 6. Create a [GitHub Release](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/releases/new): Here you can create a new tag that matches the released version (e.g., v1.2.0). Then paste the contents of the CHANGES file there too.
 
@@ -36,8 +36,14 @@
      password = <add your token here>
    ```
 
-> Note 2: When you upload with `twine upload dist/*1.2.0*`, it is automatically checked what the package is in the .toml file and PyPI uploads it in the right project (in this case the PCNtoolkit PyPI project)
+> Note 2: When you upload with `twine upload dist/*1.2.0*`, it is automatically checked what the package is in the .toml file and PyPI uploads it in the right project (in this case the PCNtoolkit PyPI project).
 
+> Note 3: To make sure all the files are included in your package you can run:
+  
+   ```bash
+   pip install check-wheel-contents
+   check-wheel-contents --package pcntoolkit dist/*1.2.0*          
+   ```
 <br>
 
 **Dissemination**
