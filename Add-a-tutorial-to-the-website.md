@@ -4,9 +4,9 @@
 1. Create a new Jupyter notebook in `examples/`
 2. Run all cells so outputs are saved in the notebook
 3. If you want to add an external png to the notebook, add it to the `doc/pages/images/` folder and link it to your notebook e.g. 
-  ```bash
-  ![Figure 1: blabla](../doc/pages/images/blabla.png)
-  ```
+   ```bash
+   ![Figure 1: blabla](../doc/pages/images/blabla.png)
+   ```
 
 ### 2. Set up your development environment
 Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#setting-up-your-local-development-environment)  
@@ -14,15 +14,15 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
 
 ### 3. Convert notebook to documentation (.rst) format
 1. Install `pandoc` (required for conversion):
-  ```bash
-  conda install -c conda-forge pandoc
-  ```
+   ```bash
+   conda install -c conda-forge pandoc
+   ```
 
 2. Convert all example notebooks to .rst files:
 
-  ```bash
-  python doc/convert_notebooks.py
-  ```
+   ```bash
+   python doc/convert_notebooks.py
+   ```
 
 > Note: Never edit the .rst files but only the .ipynb files. The .rst are always automatically generated from the .ipynb files
 
