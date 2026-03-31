@@ -24,4 +24,6 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
 
 ### 4. Build and check if you changes appear in the website
 
-Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#building-the-website)
+1. Add the new tutorial as a section (toctree) in doc\index.rst file
+
+2. Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#building-the-website)
