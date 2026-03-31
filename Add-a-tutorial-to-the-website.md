@@ -25,6 +25,7 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
   ```
 
 > Note: Never edit the .rst files but only the .ipynb files. The .rst are always automatically generated from the .ipynb files
+
 > Note: `convert_notebooks.py` also makes sure external png's are displayed in the website
 
 ### 4. Build and check if you changes appear in the website
