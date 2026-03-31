@@ -8,7 +8,7 @@
 Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#setting-up-your-local-development-environment)  
 
 
-### 3. Convert notebook to documentation format
+### 3. Convert notebook to documentation (.rst) format
 1. Install `pandoc` (required for conversion):
   ```bash
   conda install -c conda-forge pandoc
@@ -19,6 +19,8 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
   ```bash
   python doc/convert_notebooks.py
   ```
+
+> Note: Never edit the .rst files but only the .ipynb files. The .rst are always automatically generated from the .ipynb files
 
 ### 4. Build and check if you changes appear in the website
 
