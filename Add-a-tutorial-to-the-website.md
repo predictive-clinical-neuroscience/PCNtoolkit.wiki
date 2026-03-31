@@ -3,10 +3,7 @@
 ### 1. Create and run your notebook
 1. Create a new Jupyter notebook in `examples/`
 2. Run all cells so outputs are saved in the notebook
-3. If you want to add an external png to the notebook, add it to the `doc/pages/images/` folder and link it to your notebook e.g. 
-   ```bash
-   ![](../doc/pages/images/blabla.png)
-   ```
+> Note: Do not add external png's in jupyter notebooks as they can not be displayed in the website
 
 ### 2. Set up your development environment
 Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#setting-up-your-local-development-environment)  
@@ -25,8 +22,6 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
    ```
 
 > Note: Never edit the .rst files but only the .ipynb files. The .rst are always automatically generated from the .ipynb files
-
-> Note: `convert_notebooks.py` also makes sure external png's are displayed in the website
 
 ### 4. Build and check if you changes appear in the website
 
