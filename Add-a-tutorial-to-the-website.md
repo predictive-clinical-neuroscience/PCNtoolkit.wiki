@@ -5,7 +5,7 @@
 2. Run all cells so outputs are saved in the notebook
 3. If you want to add an external png to the notebook, add it to the `doc/pages/images/` folder and link it to your notebook e.g. 
    ```bash
-   ![Figure 1: blabla](../doc/pages/images/blabla.png)
+   ![](../doc/pages/images/blabla.png)
    ```
 
 ### 2. Set up your development environment
