@@ -16,7 +16,9 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
 
 2. Convert all example notebooks to .rst files:
 
-`python doc/convert_notebooks.py`
+  ```bash
+  python doc/convert_notebooks.py
+  ```
 
 ### 4. Build and check if you changes appear in the website
 
