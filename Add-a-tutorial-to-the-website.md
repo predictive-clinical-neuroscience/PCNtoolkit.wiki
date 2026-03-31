@@ -31,3 +31,5 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
 1. Add the new tutorial as a section (toctree) in doc\index.rst file
 
 2. Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#building-the-website)
+
+> Make sure your jupyter notebook has a title in the beginner otherwise it won't be built in the website, e.g., `# This is a beautiful title`
