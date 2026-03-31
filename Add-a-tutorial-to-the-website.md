@@ -1,5 +1,3 @@
-## Tutorial Workflow
-
 ### 1. Create and run your notebook
 1. Create a new Jupyter notebook in `examples/`
 2. Run all cells so outputs are saved in the notebook
