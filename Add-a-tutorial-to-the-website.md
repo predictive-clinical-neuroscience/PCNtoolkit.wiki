@@ -3,6 +3,10 @@
 ### 1. Create and run your notebook
 1. Create a new Jupyter notebook in `examples/`
 2. Run all cells so outputs are saved in the notebook
+3. If you want to add an external png to the notebook, add it to the `doc/pages/images/` folder and link it to your notebook e.g. 
+  ```bash
+  ![alt text](../doc/pages/images/blabla.png)
+  ```
 
 ### 2. Set up your development environment
 Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#setting-up-your-local-development-environment)  
