@@ -5,21 +5,19 @@
 2. Run all cells so outputs are saved in the notebook
 
 ### 2. Set up your development environment
-Follow the official guide:  
-https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#setting-up-your-local-development-environment
+Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#setting-up-your-local-development-environment)  
 
-### 3. Install required dependencies
-Install `pandoc` (required for conversion):
-```bash
-conda install -c conda-forge pandoc
 
-### 4. Convert notebook to documentation format
+### 3. Convert notebook to documentation format
+1. Install `pandoc` (required for conversion):
+  ```bash
+  conda install -c conda-forge pandoc
+  ```
 
-Convert all example notebooks to .rst files:
+2. Convert all example notebooks to .rst files:
 
 `python doc/convert_notebooks.py`
 
-### 5. Build and preview the website
+### 4. Build and check if you changes appear in the website
 
-Follow the guide to build the docs locally and check your changes:
-https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#building-the-website
+Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#building-the-website)
