@@ -36,9 +36,11 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
 
 3. In the ipynb, always add an empty line before bullet points to make sure they are displayed in the website correctly.
 
-4. Add `;` at the end of every `fit` and `predict` call to avoid printing large outputs that clutter the notebook:  
-   
-   `baseline_model.fit_predict(train_all, test_all);`
+4. Add `;` at the end of every `fit` and `predict` call to avoid printing large outputs that clutter the notebook: 
+ 
+   ```python
+   baseline_model.fit_predict(train_all, test_all);
+   ```
 
 5. Set `progressbar=False` to prevent progress output from cluttering the notebook when HBR is running:  
 
