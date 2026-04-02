@@ -29,4 +29,6 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
 
 > Make sure your Jupyter notebook has a title in the beginner otherwise it won't be built in the website, e.g., `# This is a beautiful title`
 
-> Always keep headings in order: # → ## → ###. Don’t skip or reverse levels (like # → ### → ##), or the website will display titles and subtitles incorrectly.
+> In the ipynb, always keep headings in order: # → ## → ###. Don’t skip or reverse levels (like # → ### → ##), or the website will display titles and subtitles incorrectly.
+
+> In the ipynb, always add an empty line before bullet points to make sure they are displayed in the website correctly
