@@ -27,4 +27,6 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
 
 2. Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#building-the-website)
 
-> Make sure your jupyter notebook has a title in the beginner otherwise it won't be built in the website, e.g., `# This is a beautiful title`
+> Make sure your Jupyter notebook has a title in the beginner otherwise it won't be built in the website, e.g., `# This is a beautiful title`
+
+> Always keep headings in order: # → ## → ###. Don’t skip or reverse levels (like # → ### → ##), or the website will display titles and subtitles incorrectly.
