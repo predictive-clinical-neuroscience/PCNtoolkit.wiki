@@ -27,7 +27,8 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
 
 2. Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/contributing.html#building-the-website)
 
-
+<br>
+<br>
 #### And last but not least, some advice from a fellow programmer:
 
 1. Make sure your Jupyter notebook has a title in the beginner otherwise it won't be built in the website, e.g., `# This is a beautiful title`
