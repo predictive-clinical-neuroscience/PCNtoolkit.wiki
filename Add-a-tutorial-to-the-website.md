@@ -57,3 +57,7 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
        likelihood=likelihood,
    )
    ```
+
+6. Do not rename the ipynb's e.g., keep `12_federated_learning.ipynb` as it is. Links on the website, Google indexing, and internal notebook references all depend on this filename. Renaming it will break those links.  
+
+> TODO: find a better way to manage internal notebook references (e.g., using global constants?).
