@@ -2,13 +2,38 @@ PCNtoolkit supports Linux and MacOS. If you have Windows please install [WSL](ht
 
 If you are not able to install WSL, there is still possibility to contribute from Windows:
 
-### 1. Install g++ compiler
+### 1.1 Install g++ compiler
 
 ```bash
 conda install -c conda-forge m2w64-toolchain libpython
 ```
 
 These are required to compile C/C++ extensions when you run a Hierarchical Bayesian Regression (HBR) model.
+
+### 1.2 Install BLAS
+
+BLAS (Basic Linear Algebra Subprograms) provides optimized routines for matrix and vector
+operations and can help speed up the HBR.
+
+Install OpenBLAS into your active conda environment:
+
+```bash
+conda install -c conda-forge openblas
+```
+
+This places two files in your environment:
+- `<env>/Library/lib/openblas.lib` - import library, used at link time
+- `<env>/Library/bin/openblas.dll` - shared library, loaded at runtime
+
+Then link pytensor to use BLAS
+```bash
+import sys
+import os
+from pytensor.configdefaults import config
+
+conda_lib_path = os.path.join(sys.prefix, "Library", "lib")
+config.blas__ldflags = f"-L{conda_lib_path} -lopenblas"
+```
 
 ### 2. Installing Make on Windows
 
