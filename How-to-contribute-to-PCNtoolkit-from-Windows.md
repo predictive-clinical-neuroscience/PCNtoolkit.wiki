@@ -2,7 +2,7 @@ PCNtoolkit supports Linux and MacOS. If you have Windows please install [WSL](ht
 
 If you are not able to install WSL, there is still possibility to contribute from Windows:
 
-### 1. Install additional conda packages
+### 1. Install g++ compiler
 
 ```bash
 conda install -c conda-forge m2w64-toolchain libpython
