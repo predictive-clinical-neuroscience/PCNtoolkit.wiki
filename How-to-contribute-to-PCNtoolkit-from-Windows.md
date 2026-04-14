@@ -10,7 +10,7 @@ conda install -c conda-forge m2w64-toolchain libpython
 
 These are required to compile C/C++ extensions when you run a Hierarchical Bayesian Regression (HBR) model.
 
-### 1.2 Install BLAS
+### 1.2 Install BLAS (OPTIONAL)
 
 BLAS (Basic Linear Algebra Subprograms) provides optimized routines for matrix and vector
 operations and can help speed up the HBR.
