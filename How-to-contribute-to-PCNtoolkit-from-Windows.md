@@ -31,6 +31,7 @@ import sys
 import os
 from pytensor.configdefaults import config
 
+# sys.prefix returns the root directory of the currently active python environment
 conda_lib_path = os.path.join(sys.prefix, "Library", "lib")
 config.blas__ldflags = f"-L{conda_lib_path} -lopenblas"
 ```
