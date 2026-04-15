@@ -48,4 +48,4 @@
 
 **Dissemination**
 
-10. It is a good practice to share the release in [Neurostars](https://neurostars.org/c/announcements/6)
+10. It is a good practice to share the release in [Neurostars](https://neurostars.org/c/announcements/6) and inform users to upgrade the package with: `pip install --upgrade pcntoolkit`
