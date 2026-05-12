@@ -1,24 +1,16 @@
-# Migrating saved pretrained models to new versions
-
 PCNtoolkit saves trained models as JSON files.
 These files allow to reload the pretrained model parameters back to our workspace (without having to re-estimate the models - which saves a lot of time, especially for models that are trained on thousands of subjects). As PCNtoolkit develops, the internal structure of these saved files may change.
 
-For example: a parameter may be renamed, added or removed. Also parameters may change representation (e.g. from integer to list)
+For example: a parameter may be renamed or parameters may change representation (e.g. from integer to list)
 
-To make sure older saved models still work with newer versions of PCNtoolkit, we use migrate an old saved model format into the format expected by the current version of PCNtoolkit.
+To make sure older saved models still work with newer versions of PCNtoolkit, we migrate an old saved model format into the format expected by the current version of PCNtoolkit.
 
 
 ## Analogy: opening an old Word document
 
-A useful analogy is opening an old `.doc` file in a new version of Microsoft Word.
+A useful analogy is opening an old `.doc` file in a new version of Microsoft Word. You do not manually edit the file format yourself. You simply click **Open**. Word detects that the file was created with an older format and automatically converts it so that the new version can read it.
 
-You do not manually edit the file format yourself. You simply click **Open**.
-
-Word detects that the file was created with an older format and automatically converts it so that the new version can read it.
-
-PCNtoolkit does something similar.
-
-When you load an older saved model, PCNtoolkit checks which version created the model and, if needed, automatically updates the saved model information before loading it.
+PCNtoolkit does something similar. When you load an older saved model, PCNtoolkit checks which version created the model and, if needed, automatically updates the saved model information before loading it.
 
 
 ## Every model saved by PCNtoolkit contains a field called `ptk_version`.
