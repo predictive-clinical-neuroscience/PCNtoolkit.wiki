@@ -102,10 +102,7 @@ Add a test in:
 test/test_util/test_migration.py
 ```
 
-The test should check that an old dictionary is correctly converted into the new dictionary.
-
-Use a local `MigrationRegistry()` instance rather than the global registry, so the test is isolated.
-
+The test should check that an old dictionary is correctly converted into the new dictionary. For this test you need to add a JSON file from an old version, then load it in to the new version and check that all the contents were correctly transformed.
 
 ## Rules for writing migration functions
 
