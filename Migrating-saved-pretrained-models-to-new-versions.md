@@ -56,15 +56,12 @@ Please upgrade PCNtoolkit.
 ## Step 1: Identify the component name
 
 The components (classes) below are the ones that load data from the JSON saved model
-
-| Class | Component name |
-|||
-| `BLR` | `"BLR"` |
-| `HBR` | `"HBR"` |
-| `BasisFunction` | `"BasisFunction"` |
-| `Scaler` | `"Scaler"` |
-| `Likelihood` | `"Likelihood"` |
-| `BasePrior` and related prior classes | `"Prior"` |
+* `BLR`
+* `HBR`
+* `BasisFunction`
+* `Scaler`
+* `Likelihood`
+* `Prior`
 
 
 ## Step 2: Write and register the migration
