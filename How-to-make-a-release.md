@@ -12,11 +12,11 @@
 
 **GitHub steps: GitHub release, website, Zenodo**
 
-4. Merge dev to master and then master back to dev.
+4. Merge dev to master. This merge to master _triggers_ the webhook and rebuilds the stable website AND _triggers_ **a github action that performs steps 5 and 6**.
 
-5. This merge to master _triggers_ the webhook and rebuilds the stable website.
+5. Merge master back to dev
 
-> Note: Wait for the tests to pass and finish the merge of the PR before going to the next step. Otherwise you will tag and release the old `master` branch in the next step
+> Note: Wait for the tests to pass and finish the merge of the PR from dev to master before going to the next step. Otherwise you will tag and release the old `master` branch in the next step.
 
 6. Create a [GitHub Release](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/releases/new): Here you can create a new tag that matches the released version (e.g., v1.2.0). Then paste the contents of the CHANGES file there too.
 
