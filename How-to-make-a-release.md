@@ -25,6 +25,7 @@
 <br>
 
 **PyPI steps**
+
 For the steps below checkout to the `master` branch:
 
 8. Build the Python package: Run `pip install build` and then `python -m build`. This creates dist/pcntoolkit-1.2.0.tar.gz and dist/pcntoolkit-1.2.0-py3-none-any.whl
