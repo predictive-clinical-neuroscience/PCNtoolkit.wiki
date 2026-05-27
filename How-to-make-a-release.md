@@ -42,18 +42,9 @@ For the steps below checkout to the `master` branch:
 
 > **Note 2:** When you upload with `twine upload dist/*1.2.0*`, it is automatically checked what the package is in the .toml file and PyPI uploads it in the right project (in this case the PCNtoolkit PyPI project).
 
-> **Note 3:** To make sure all the files are included in your package you can run:
+> **Note 3:** To make sure the release is ready to go, you can install the pcntoolkit in a new venv and run a BLR and HBR tutorial:
 >
-> ```bash
-> pip install check-wheel-contents
-> check-wheel-contents --package pcntoolkit dist/*1.2.0*
-> ```
->
-> You should see something like:
-> ```
-> dist\pcntoolkit-1.2.0-py3-none-any.whl: OK
-> dist\pcntoolkit-1.2.0.tar.gz: wheel has invalid filename
-> ```
+> `pip install dist/pcntoolkit-1.2.0-py3-none-any.whl`
 <br>
 
 **Dissemination**
