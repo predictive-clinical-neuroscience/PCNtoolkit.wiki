@@ -48,6 +48,13 @@ For the steps below checkout to the `master` branch:
    pip install check-wheel-contents
    check-wheel-contents --package pcntoolkit dist/*1.2.0*          
    ```
+
+   You should see something like:
+
+   ```bash
+   dist\pcntoolkit-1.2.0-py3-none-any.whl: OK
+   dist\pcntoolkit-1.2.0.tar.gz: wheel has invalid filename
+   ```
 <br>
 
 **Dissemination**
