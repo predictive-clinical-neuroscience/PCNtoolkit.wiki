@@ -32,15 +32,15 @@ For the steps below checkout to the `master` branch:
 
 9. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*1.2.0*`. It will ask for your user's API token. 
 
-> Note 1: To make an API token, go to your PyPI account settings and generate one, then create a file in `$HOME/.pypirc` (`$HOME/` is `C:/Users/user` in Windows) and add the token in there:
+> **Note 1**: To make an API token, go to your PyPI account settings and generate one, then create a file in `$HOME/.pypirc` (`$HOME/` is >`C:/Users/user` in Windows) and add the token in there:
+>
+>  ```bash
+>    [pypi]
+>     username = __token__
+>     password = <add your token here>
+>   ```
 
-   ```bash
-   [pypi]
-     username = __token__
-     password = <add your token here>
-   ```
-
-> Note 2: When you upload with `twine upload dist/*1.2.0*`, it is automatically checked what the package is in the .toml file and PyPI uploads it in the right project (in this case the PCNtoolkit PyPI project).
+> **Note 2:** When you upload with `twine upload dist/*1.2.0*`, it is automatically checked what the package is in the .toml file and PyPI uploads it in the right project (in this case the PCNtoolkit PyPI project).
 
 > **Note 3:** To make sure all the files are included in your package you can run:
 >
