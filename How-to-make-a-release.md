@@ -61,4 +61,4 @@ For the steps below checkout to the `master` branch:
 
 **Dissemination**
 
-10. It is a good practice to share the release in [Neurostars](https://neurostars.org/c/announcements/6) and inform users to upgrade the package with: `pip install --upgrade pcntoolkit`
+10. It is a good practice to share the release in [Neurostars](https://neurostars.org/tags/c/announcements/6/pcntoolkit/1106) and inform users to upgrade the package with: `pip install --upgrade pcntoolkit`
