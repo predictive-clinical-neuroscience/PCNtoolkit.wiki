@@ -51,7 +51,7 @@ For the steps below checkout to the `master` branch:
 > pip install dist/pcntoolkit-1.2.0-py3-none-any.whl
 > ```
 >
-> Run one BLR and one HBR tutorial to check that all works well. Once done, clean up with:
+> Once done, clean up with:
 >
 > ```bash
 > conda deactivate
