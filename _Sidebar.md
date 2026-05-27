@@ -4,7 +4,7 @@
   * [PCNtoolkit from Windows](PCNtoolkit-from-Windows)
   * [Add a tutorial to the website](Add-a-tutorial-to-the-website)
   * [Migrating saved pretrained models to new versions](Migrating-saved-pretrained-models-to-new-versions)
-  * [Common errors when setting up the dev environment](Common-errors-when-setting-up-dev-environment)
+  * [Common errors in dev environment setup](Common-errors-in-dev-environment-setup)
 * **Maintainers guide**
   * [Software architecture](Software-architecture)
   * [How to make a release](How-to-make-a-release)
