@@ -44,7 +44,19 @@ For the steps below checkout to the `master` branch:
 
 > **Note 3:** To make sure the release is ready to go, you can install the pcntoolkit in a new venv and run a BLR and HBR tutorial:
 >
-> `pip install dist/pcntoolkit-1.2.0-py3-none-any.whl`
+> ```bash
+> conda create -n test_120 python=3.12
+> conda activate test_120 
+> conda install -c conda-forge m2w64-toolchain libpython # windows only
+> pip install dist/pcntoolkit-1.2.0-py3-none-any.whl
+> ```
+>
+> Run one BLR and one HBR tutorial to check that all works well. Once done, clean up with:
+>
+> ```bash
+> conda deactivate
+> conda remove -n test-env --all
+> ```
 <br>
 
 **Dissemination**
