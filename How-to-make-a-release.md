@@ -49,6 +49,11 @@ For the steps below checkout to the `master` branch:
 > ```bash
 > conda create -n test_120 python=3.12
 > conda activate test_120 
+> ```
+>
+> Install packages:
+>
+>```bash
 > conda install -c conda-forge m2w64-toolchain libpython # windows only
 > pip install dist/pcntoolkit-1.2.0-py3-none-any.whl
 > ```
