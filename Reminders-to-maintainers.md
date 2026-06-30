@@ -4,4 +4,4 @@
    pip install check-wheel-contents
    check-wheel-contents --package pcntoolkit dist/*1.2.0*  
    ```
-3. Always name your branches starting with `maint/`
+3. Always name your branches starting with `<your-username>/`
