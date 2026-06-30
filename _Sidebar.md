@@ -9,8 +9,7 @@
   * [Software architecture](Software-architecture)
   * [How to make a release](How-to-make-a-release)
   * [Reminders to maintainers](Reminders-to-maintainers)
-* **User guide**
-  * [Install PCNtoolkit on a cluster with no internet](Install-PCNtoolkit-on-a-cluster-with-no-internet)
 * **Donders Institute HPC cluster**
   * [How to connect to the Donders HPC cluster via VS Code](How-to-connect-to-the-Donders-HPC-cluster-via-VS-Code)
   * [Useful Linux bash commands](Useful-Linux-bash-commands)
+  * [Install PCNtoolkit on a cluster with no internet](Install-PCNtoolkit-on-a-cluster-with-no-internet)
