@@ -1,5 +1,3 @@
-# Use PCNtoolkit to a Linux cluster without internet
-
 *The problem*: Your cluster has no internet, so `pip install pcntoolkit` won't work.
 
 *The fix*: Take the environment you already built on a cluster *with* internet, zip it into one file, and copy that file over.
