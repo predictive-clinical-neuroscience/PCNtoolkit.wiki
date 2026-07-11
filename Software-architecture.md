@@ -1,6 +1,4 @@
-The diagram below shows the high-level software architecture of PCNtoolkit.
-
-[![PCNtoolkit software architecture](images/pcntoolkit_architecture.png)](images/pcntoolkit_architecture.png)
+Here we explain the high-level software architecture of PCNtoolkit.
 
 ## Normative modelling 
 
@@ -47,9 +45,13 @@ Wraps `fit`/`predict` to run parallel / on a cluster (SLURM/Torque) and handle c
 
 Computes statistical metrics (R², RMSE, MSLL, ...) on results.
 
-### `plotter` (`util/plotter.py`)
+### plotter (`util/plotter.py`)
 Plot centile curves
 
 ### CLI (`normative.py`) 
 
 Lets you run models from the terminal instead of writing Python. It's a thin layer: it reads a config, then calls the same `fit/predict/load_data`
+
+# Architecture diagram
+
+[![PCNtoolkit software architecture](images/pcntoolkit_architecture.png)](images/pcntoolkit_architecture.png)
