@@ -30,11 +30,11 @@ Algorithms used by the regression models. Each is an abstract base + subclasses.
 
 Extends xarray's `Dataset` and carries `X` (covariates), `Y` (responses), batch effects, and results (`Z`, centiles). Can hold arrays with different dimensions. Built via `from_dataframe` / `from_ndarrays` / `from_paths`. 
 
-## Longitudinal normative modelling
+## 4. Longitudinal normative modelling
 
 Once you have a fit-predicted `NormativeModel`, you can move to longitudinal scoring. 
 
-### 4. LongitudinalScore (`longitudinal_score/`)
+### LongitudinalScore (`longitudinal_score/`)
 
 It is the abstract base class. It requires a fitted model and rejects cross-sectional data. Two scores supported now:
   - `ZDiffScore`: BLR-only, exactly two timepoints.
