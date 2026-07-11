@@ -1,6 +1,12 @@
-Here we explain the high-level software architecture of PCNtoolkit.
+# Architecture diagram
 
-## Normative modelling 
+[![PCNtoolkit software architecture](images/pcntoolkit_architecture.png)](images/pcntoolkit_architecture.png)
+
+# Architecture description
+
+Below we explain in words the high-level software architecture of the PCNtoolkit as seen in the diagram above. To better separate the classes we split them 5 thematic categories:
+
+## 1. Normative modelling 
 
 ### NormativeModel (`normative_model.py`) 
 
@@ -12,14 +18,14 @@ It is the abstract base which creates a template every model implements (`fit`, 
   - `BLR` (`blr.py`)
   - `HBR` (`hbr.py`)
 
-## Math behind normative modelling
+## 2. Math behind normative modelling
 
 Algorithms used by the regression models. Each is an abstract base + subclasses.
 
 - `BLR` (`regression_model/blr.py`): + uses `BasisFunction` (separate mean/var basis) and can use `WarpBase` (w-BLR: fit non-Gaussian distributions).
 - `HBR` (`regression_model/hbr.py`): uses a `Likelihood` → composes `BasePrior` → composes `BasisFunction` (only if `LinearPrior` is selected).
 
-## Data
+## 3. Data
 ### NormData (`dataio/norm_data.py`) 
 
 Extends xarray's `Dataset` and carries `X` (covariates), `Y` (responses), batch effects, and results (`Z`, centiles). Can hold arrays with different dimensions. Built via `from_dataframe` / `from_ndarrays` / `from_paths`. 
@@ -28,14 +34,14 @@ Extends xarray's `Dataset` and carries `X` (covariates), `Y` (responses), batch 
 
 Once you have a fit-predicted `NormativeModel`, you can move to longitudinal scoring. 
 
-### LongitudinalScore (`longitudinal_score/`)
+### 4. LongitudinalScore (`longitudinal_score/`)
 
 It is the abstract base class. It requires a fitted model and rejects cross-sectional data. Two scores supported now:
   - `ZDiffScore`: BLR-only, exactly two timepoints.
   - `ZGainScore`: works with **any** `RegressionModel`, estimates a correlation matrix `R`, supports thrive lines. The math behind `ZGainScore` are in `velocity.py` (computes correlation matrix, thrive lines, z-gain).
 
 
-## Infrastructure layer
+## 5. Infrastructure layer
 
 ### Runner (`util/runner.py`)
 Wraps `fit`/`predict` to run parallel / on a cluster (SLURM/Torque) and handle cross-validation. **Uses** `NormativeModel`
@@ -52,6 +58,4 @@ Plot centile curves
 
 Lets you run models from the terminal instead of writing Python. It's a thin layer: it reads a config, then calls the same `fit/predict/load_data`
 
-# Architecture diagram
 
-[![PCNtoolkit software architecture](images/pcntoolkit_architecture.png)](images/pcntoolkit_architecture.png)
