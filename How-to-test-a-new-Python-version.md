@@ -5,7 +5,7 @@ An example is [PR #504](https://github.com/predictive-clinical-neuroscience/PCNt
 Make sure all the dependencies in the toml support the new Python version. If necessary increase their lower or upper bounds
 
 
-## 2. Adjust Python version requirement in `pyproject.toml`:**
+## 2. Adjust Python version requirement in `pyproject.toml`:
 
 eg:
 ```toml
