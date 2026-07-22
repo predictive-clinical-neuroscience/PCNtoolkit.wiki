@@ -16,6 +16,8 @@
 
 > Note: Wait for the tests to pass and finish the merge of the PR from dev to master before going to the next steps. Otherwise you will tag and release the old `master` branch in the next step.
 
+> Note: To do even more tests we can run the `run-notebooks` action with a dry run (=no commit) in the Actions tab.
+
 5. Merge master back to dev. 
 
 > Note: You may need to press the Merge button manually, since the GitHub Action does not have admin privileges.
