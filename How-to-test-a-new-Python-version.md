@@ -1,4 +1,4 @@
-A full worked example is [PR #504](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/504), which added Python 3.13 support.
+An example is [PR #504](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/504), which added Python 3.13 support.
 
 ## 1. Dependencies
 
