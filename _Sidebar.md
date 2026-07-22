@@ -10,6 +10,7 @@
   * [How to make a release](How-to-make-a-release)
   * [Reminders to maintainers](Reminders-to-maintainers)
 * **Donders Institute HPC cluster**
+  * [Getting access to the cluster](Getting-access-to-the-cluster)
   * [How to connect to the Donders HPC cluster via VS Code](How-to-connect-to-the-Donders-HPC-cluster-via-VS-Code)
   * [Useful Linux bash commands](Useful-Linux-bash-commands)
   * [Install PCNtoolkit on a cluster with no internet](Install-PCNtoolkit-on-a-cluster-with-no-internet)
