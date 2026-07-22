@@ -8,6 +8,7 @@
 * **Maintainers guide**
   * [Software architecture](Software-architecture)
   * [How to make a release](How-to-make-a-release)
+  * [How to test a new Python version](How-to-test-a-new-Python-version)
   * [Reminders to maintainers](Reminders-to-maintainers)
 * **Donders Institute HPC cluster**
   * [Getting access to the cluster](Getting-access-to-the-cluster)
