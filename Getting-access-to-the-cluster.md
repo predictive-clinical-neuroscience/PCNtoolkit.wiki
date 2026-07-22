@@ -31,7 +31,8 @@ There are many passwords to set and remember:
 
 *(ask PI)*
 
-- This folder is part of the cluster but it requires separate permission
+- This folder is part of the shared network folders in the cluster but it requires separate permission.
+- It includes datasets.
 - Permission is granted by the PI manually.
 
 ## Step 5: Enable running interactive jobs on the cluster
