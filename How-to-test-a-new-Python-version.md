@@ -2,7 +2,7 @@ An example is [PR #504](https://github.com/predictive-clinical-neuroscience/PCNt
 
 ## 1. Dependencies
 
-Make sure all the dependencies in the toml support Python 3.13. If necessary increase their lower or upper bounds
+Make sure all the dependencies in the toml support the new Python version. If necessary increase their lower or upper bounds
 
 
 ## 2. Adjust Python version requirement in `pyproject.toml`:**
