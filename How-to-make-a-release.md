@@ -14,9 +14,12 @@
 
 4. Merge dev to master. This merge to master _triggers_ the webhook and rebuilds the stable website AND _triggers_ **a github action (`release.yml`) that performs steps 5 and 6**.
 
-> Note: Wait for the tests to pass and finish the merge of the PR from dev to master before going to the next steps. Otherwise you will tag and release the old `master` branch in the next step.
+   > Note: Wait for the tests to pass and finish the merge of the PR from dev to master before going to the next steps. Otherwise you will tag and release the old `master` branch in the next step.
 
-> Note: To do even more tests we can run the `run-notebooks` action with a dry run (=no commit) in the Actions tab.
+   > Note: To do even more "tests" we can run all the websites notebooks with the `run-notebooks` action. You can do that in the Actions tab and choose a dry run (=no commit):
+
+   <img width="700" height="250" alt="image" src="https://github.com/user-attachments/assets/c85ef61f-4aad-45d1-8d84-be334b9e0a6d" />
+
 
 5. Merge master back to dev. 
 
