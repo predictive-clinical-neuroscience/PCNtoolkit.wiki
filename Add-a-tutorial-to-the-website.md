@@ -19,7 +19,9 @@ Follow the [website guide](https://pcntoolkit.readthedocs.io/en/stable/pages/con
    python doc/convert_notebooks.py
    ```
 
-> Note: Never edit the .rst files but only the .ipynb files. The .rst are always automatically generated from the .ipynb files
+> Note1: Never edit the .rst files but only the .ipynb files. The .rst are always automatically generated from the .ipynb files
+
+This step also copies the Jupyter notebooks into the `doc/` folder without any printed output. The notebooks can then be downloaded directly from the website with a click of a button.
 
 ### 4. Build and check if you changes appear in the website
 
