@@ -1,5 +1,7 @@
 **Local steps**
 
+> If you migrated a pretrained model, check that `introduced_in `in every new `@registry.register(...)` in `pcntoolkit/util/migration.py` matches the actual release version number.
+
 1. Bump version: Edit `pyproject.toml,` e.g., change version = "1.1.2" to version = "1.2.0" (or whatever the new version is).
 
 2. Edit `CHANGES ` file: Add major changes, minor changes and bug fixes.
