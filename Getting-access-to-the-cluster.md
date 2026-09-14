@@ -1,4 +1,4 @@
-Before you can start using the Donders HPC cluster, there are a number of administrative steps to complete.
+Before you can start using the Donders HPC cluster, there are a number of administrative steps to complete*.
 
 ## Step 1: Complete a pre-form and sign a contract
 
@@ -48,3 +48,7 @@ $ sacctmgr show assoc user=$USER format=user,account,partition,qos
 ----------      ----------       ----------      -------
 <your-username>   preclineu                       normal
 ```
+
+
+---
+*This document was written during the GSoC 2026
