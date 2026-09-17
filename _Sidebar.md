@@ -13,5 +13,6 @@
 * **Donders Institute HPC cluster**
   * [Getting access to the cluster](Getting-access-to-the-cluster)
   * [How to connect to the Donders HPC cluster via VS Code](How-to-connect-to-the-Donders-HPC-cluster-via-VS-Code)
+  * [Pushing to GitHub from HPC cluster](Pushing-to-GitHub-from-HPC-cluster)
   * [Useful Linux bash commands](Useful-Linux-bash-commands)
   * [Install PCNtoolkit on a cluster with no internet](Install-PCNtoolkit-on-a-cluster-with-no-internet)
