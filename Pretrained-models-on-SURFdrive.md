@@ -93,5 +93,3 @@ Use the `fetch_models` function from PCNtoolkit in your analysis:
 ![How fetch_models works](images/pretrained_fetch_models.svg)
 
 Users never type a SURFdrive path. Only `fetch_models` knows the paths, so if folders change we fix it once for everyone.
-
-Script: TODO: link
