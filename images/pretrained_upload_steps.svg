@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 130" width="780" height="130" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e7d4f"/>
+    </marker>
+  </defs>
+  <rect width="780" height="130" fill="#ffffff"/>
+
+  <rect x="10" y="25" width="210" height="80" rx="8" fill="#e8f4ec" stroke="#2e7d4f" stroke-width="2"/>
+  <text x="115" y="58" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">1. New version folder</text>
+  <text x="115" y="84" text-anchor="middle" font-size="15" font-family="Consolas, monospace" fill="#52606d">1.0/, 1.1/, …</text>
+
+  <line x1="225" y1="65" x2="275" y2="65" stroke="#2e7d4f" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="280" y="25" width="210" height="80" rx="8" fill="#e8f4ec" stroke="#2e7d4f" stroke-width="2"/>
+  <text x="385" y="58" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">2. Add README.md</text>
+  <text x="385" y="84" text-anchor="middle" font-size="15" fill="#52606d">+ the model zip</text>
+
+  <line x1="495" y1="65" x2="545" y2="65" stroke="#2e7d4f" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="550" y="25" width="220" height="80" rx="8" fill="#fdf3e7" stroke="#b7791f" stroke-width="2"/>
+  <text x="660" y="58" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2933">3. Update changelog.md</text>
+  <text x="660" y="84" text-anchor="middle" font-size="15" fill="#52606d">required when deleting</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Helvetica, Arial, sans-serif" xml:space="preserve">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e7d4f"/>
+    </marker>
+  </defs>
+  <rect width="900" height="430" fill="#ffffff"/>
+
+  <!-- user script -->
+  <rect x="10" y="45" width="220" height="100" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="120" y="72" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2933">your script</text>
+  <text x="25" y="98" font-size="13" font-family="Consolas, monospace" fill="#374151">fetch_models(</text>
+  <text x="25" y="116" font-size="13" font-family="Consolas, monospace" fill="#374151">  "BLRw_ct_DES",</text>
+  <text x="25" y="134" font-size="13" font-family="Consolas, monospace" fill="#374151">  "1.0")</text>
+
+  <!-- SURFdrive -->
+  <rect x="280" y="10" width="610" height="165" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="2"/>
+  <rect x="280" y="10" width="610" height="34" rx="8" fill="#e8f4ec"/>
+  <text x="585" y="33" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2933">SURFdrive</text>
+
+  <line x1="233" y1="95" x2="306" y2="95" stroke="#2e7d4f" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="310" y="70" width="150" height="50" rx="6" fill="#e8f4ec" stroke="#2e7d4f" stroke-width="1.5"/>
+  <text x="385" y="100" text-anchor="middle" font-size="14" font-family="Consolas, monospace" fill="#1f2933">BLRw_ct_DES/</text>
+  <text x="385" y="145" text-anchor="middle" font-size="13" fill="#52606d">1. find model</text>
+
+  <line x1="463" y1="95" x2="513" y2="95" stroke="#2e7d4f" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="520" y="70" width="140" height="50" rx="6" fill="#e8f4ec" stroke="#2e7d4f" stroke-width="1.5"/>
+  <text x="590" y="100" text-anchor="middle" font-size="14" font-family="Consolas, monospace" fill="#1f2933">1.0/  1.1/</text>
+  <text x="590" y="145" text-anchor="middle" font-size="13" fill="#52606d">2. check versions</text>
+
+  <line x1="663" y1="95" x2="713" y2="95" stroke="#2e7d4f" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="720" y="70" width="150" height="50" rx="6" fill="#fdf3e7" stroke="#b7791f" stroke-width="1.5"/>
+  <text x="795" y="100" text-anchor="middle" font-size="14" font-family="Consolas, monospace" fill="#1f2933">changelog.md</text>
+  <text x="795" y="145" text-anchor="middle" font-size="13" fill="#52606d">3. if deleted: why</text>
+
+  <!-- outcomes -->
+  <text x="10" y="210" font-size="16" font-weight="bold" fill="#1f2933">Result</text>
+
+  <rect x="10" y="225" width="880" height="55" rx="8" fill="#e8f4ec" stroke="#2e7d4f" stroke-width="2"/>
+  <text x="30" y="258" font-size="15" font-weight="bold" fill="#2e7d4f">1.0 exists</text>
+  <text x="260" y="258" font-size="15" fill="#1f2933">→ downloads the zip in 1.0/</text>
+
+  <rect x="10" y="295" width="880" height="55" rx="8" fill="#ebf3fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="30" y="328" font-size="15" font-weight="bold" fill="#2f6fb0">newer 1.1 exists</text>
+  <text x="260" y="328" font-size="15" fill="#1f2933">→ downloads 1.0 and says “1.1 is available”</text>
+
+  <rect x="10" y="365" width="880" height="55" rx="8" fill="#fdf3e7" stroke="#b7791f" stroke-width="2"/>
+  <text x="30" y="398" font-size="15" font-weight="bold" fill="#b7791f">1.0 deleted</text>
+  <text x="260" y="398" font-size="15" fill="#1f2933">→ clear message from changelog.md, not a crash</text>
+</svg>
