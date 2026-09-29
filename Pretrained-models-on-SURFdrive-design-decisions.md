@@ -1,4 +1,4 @@
-Decided in the lab meeting of 2026-09-29. How to upload: [Pretrained models on SURFdrive](Pretrained-models-on-SURFdrive).
+The rationale behind the decisions presented in: [Pretrained models on SURFdrive](Pretrained-models-on-SURFdrive) (taken in the lab meeting of 2026-09-29).
 
 ## SURFdrive
 * Protected storage accepted by the university; Dutch standard.
