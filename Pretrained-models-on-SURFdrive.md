@@ -75,14 +75,15 @@ Paper: <link>
 Newest first:
 
 ```markdown
-## 1.0 removed (2026-11-01)
-* Reason: QC error in site X. Use 1.1.
+## 1.0 (2026-09-29)
+* First version (67K, 89 sites).
 
 ## 1.1 (2026-10-15)
 * Added 3K subjects from 1 new site (70K, 90 sites).
 
-## 1.0 (2026-09-29)
-* First version (67K, 89 sites).
+## 1.0 removed (2026-11-01)
+* Reason: QC error in site X. Use 1.1.
+
 ```
 
 ## Download
