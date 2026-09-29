@@ -1,4 +1,4 @@
-## Uploading a model
+# Uploading a model
 
 ![Upload steps](images/pretrained_upload_steps.svg)
 
@@ -86,7 +86,7 @@ Newest first:
 
 ```
 
-## Using a model 
+# Using a model 
 
 Use the `fetch_models` function from PCNtoolkit in your analysis:
 
