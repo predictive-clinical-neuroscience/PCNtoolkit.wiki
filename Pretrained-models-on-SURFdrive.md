@@ -1,11 +1,11 @@
 # Uploading a model
 
+The 3 steps are:
+
 ![Upload steps](images/pretrained_upload_steps.svg)
 
-* Never overwrite an existing version folder. Make a new one.
-* When you delete a version, say why in `changelog.md`.
 
-See below the steps you need to take:
+The steps in more detail:
 
 ## 1. Folder structure
 
@@ -21,6 +21,9 @@ pcn-models-v2/
             ├── README.md
             └── BLRw_ct_DES_70K_90sites.zip
 ```
+
+* Never overwrite an existing version folder. Make a new one.
+* Also do not change the name of the model folder e.g., keep it `BLRw_ct_DES/`
 
 ## 2. README.md
 
@@ -76,15 +79,17 @@ Paper: <link>
 
 ```markdown
 ## 1.0 (2026-09-29)
-* First version (67K, 89 sites).
+First version (67K, 89 sites).
 
 ## 1.1 (2026-10-15)
-* Added 3K subjects from 1 new site (70K, 90 sites).
+Added 3K subjects from 1 new site (70K, 90 sites).
 
 ## 1.0 removed (2026-11-01)
-* Reason: QC error in site X. Use 1.1.
+Reason: QC error in site X. Use 1.1.
 
 ```
+
+* When you delete a version, say why in `changelog.md`.
 
 # Using a model 
 
