@@ -1,4 +1,4 @@
-## Upload
+## Uploading a model
 
 ![Upload steps](images/pretrained_upload_steps.svg)
 
@@ -86,7 +86,9 @@ Newest first:
 
 ```
 
-## Download
+## Using a model 
+
+Use the `fetch_models` function from PCNtoolkit in your analysis:
 
 ![How fetch_models works](images/pretrained_fetch_models.svg)
 
