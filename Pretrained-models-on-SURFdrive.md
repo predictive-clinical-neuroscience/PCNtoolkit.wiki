@@ -77,6 +77,8 @@ Paper: <link>
 
 ## 3. changelog.md
 
+IMPORTANT: When you delete a version, say why in `changelog.md`.
+
 ```markdown
 ## 1.0 (2026-09-29)
 First version (67K, 89 sites).
@@ -89,12 +91,10 @@ Reason: QC error in site X. Use 1.1.
 
 ```
 
-* When you delete a version, say why in `changelog.md`.
-
 # Using a model 
 
-Use the `fetch_models` function from PCNtoolkit in your analysis:
+* Use the `fetch_models` function from PCNtoolkit in your analysis
+* Users never type a SURFdrive path. Only `fetch_models` knows the paths, so if folders change we fix it once for everyone.
 
 ![How fetch_models works](images/pretrained_fetch_models.svg)
 
-Users never type a SURFdrive path. Only `fetch_models` knows the paths, so if folders change we fix it once for everyone.
