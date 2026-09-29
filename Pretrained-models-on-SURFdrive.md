@@ -1,5 +1,3 @@
-How to upload a pretrained model to SURFdrive. Why we do it this way: [Pretrained models on SURFdrive: design decisions](Pretrained-models-on-SURFdrive-design-decisions).
-
 ## Upload
 
 ![Upload steps](images/pretrained_upload_steps.svg)
