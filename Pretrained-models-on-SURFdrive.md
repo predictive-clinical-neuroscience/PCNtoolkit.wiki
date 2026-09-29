@@ -8,7 +8,7 @@
 ## Folder structure
 
 ```
-pcn-models/
+pcn-models-v2/
 └── sMRI/
     └── BLRw_ct_DES/
         ├── changelog.md                      ← what changed in each version
