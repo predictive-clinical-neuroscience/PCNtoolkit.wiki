@@ -5,7 +5,9 @@
 * Never overwrite an existing version folder. Make a new one.
 * When you delete a version, say why in `changelog.md`.
 
-## Folder structure
+See below the steps you need to take:
+
+## 1. Folder structure
 
 ```
 pcn-models-v2/
@@ -20,7 +22,7 @@ pcn-models-v2/
             └── BLRw_ct_DES_70K_90sites.zip
 ```
 
-## README.md
+## 2. README.md
 
 Purpose: what a user needs to know to decide if transfer is an option. Data details only, nothing technical.
 
@@ -70,9 +72,7 @@ Paper: <link>
 
 </details>
 
-## changelog.md
-
-Newest first:
+## 3. changelog.md
 
 ```markdown
 ## 1.0 (2026-09-29)
