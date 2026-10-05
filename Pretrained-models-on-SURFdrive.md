@@ -10,7 +10,7 @@ The steps in more detail:
 ## 1. Folder structure
 
 ```
-pcn-models-v2/
+braincharts_v1.x.x_release2/
 └── sMRI/
     └── BLRw_ct_DES/
         ├── changelog.md                      ← what changed in each version
@@ -35,20 +35,24 @@ Copy, paste and fill in:
 # <model name> <version>
 
 Paper: <link>
+Analysis code: <link to GitHub>
 
 ## Model
-* Target metric:
-* Regions of interest:
+* Response variables:
 * Covariates:
+* Batch effects:
 * PCNtoolkit version:
 
 ## Dataset
 * Total sample (N):
 * Training set (N):
 * Test set (N):
-* QC excluded (N):
 * Age range:
 * Cohorts (n):
+
+## Additional entries (if necessary)
+add here more info if necessary
+* QC excluded (N):
 * QC exclusion threshold:
 * Subjects with extreme diagnoses removed:   ← only if relevant
 ```
@@ -59,18 +63,20 @@ Paper: <link>
 **Paper:** https://www.sciencedirect.com/science/article/pii/S0006322325013794
 
 **Model**
-* Target metric: Fractional Anisotropy (FA)
-* Regions of interest: 48 white matter tracts (JHU atlas)
-* Covariates: Age, Sex, Site, dummy-coded Race (alternative models exclude Race)
+* Response variables: Fractional Anisotropy (FA) - 48 white matter tracts (JHU atlas)
+* Covariates: Age
+* Batch effects:  Sex, Site, dummy-coded Race (alternative models exclude Race)
 * PCNtoolkit version: 1.1.2
 
 **Dataset**
 * Total sample (N): 24,915
 * Training set (N): 12,457
 * Test set (N): 12,457
-* QC excluded (N): 1
 * Age range: 0.04 to 100 years
 * Cohorts (5): HCP Baby, HCP Development, HCP Young Adult, HCP Aging, UK Biobank
+
+## Additional entries (if necessary)
+* QC excluded (N): 1
 * QC exclusion threshold: Z-scores > 4 SD
 
 </details>
