@@ -51,7 +51,7 @@ Analysis code: <link to GitHub>
 * Cohorts (<number>):
 
 ## Additional info (optional)
-<anything else users should know, e.g.:>
+<!-- Anything else users should know. Examples: -->
 * QC excluded: <number>
 * QC threshold:
 * Diagnoses excluded:
@@ -61,6 +61,7 @@ Analysis code: <link to GitHub>
 <summary>Example: FA models</summary>
 
 **Paper:** https://www.sciencedirect.com/science/article/pii/S0006322325013794
+
 **Github:** https://github.com/ramonacirstian/fa_normative_modeling
 
 **Model**
