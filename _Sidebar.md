@@ -11,7 +11,6 @@
   * [Reminders to maintainers](Reminders-to-maintainers)
 * **Pretrained models**
   * [Pretrained models on SURFdrive](Pretrained-models-on-SURFdrive)
-  * [Pretrained models on SURFdrive: design decisions](Pretrained-models-on-SURFdrive-design-decisions)
   * [Migrating saved pretrained models to new versions](Migrating-saved-pretrained-models-to-new-versions)
 * **Donders Institute HPC cluster**
   * [Getting access to the cluster](Getting-access-to-the-cluster)
