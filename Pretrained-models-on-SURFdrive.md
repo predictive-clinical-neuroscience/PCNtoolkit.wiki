@@ -44,23 +44,24 @@ Analysis code: <link to GitHub>
 * PCNtoolkit version:
 
 ## Dataset
-* Total sample (N):
-* Training set (N):
-* Test set (N):
+* Total sample: <number>
+* Training set: <number>
+* Test set: <number>
 * Age range:
-* Cohorts (n):
+* Cohorts (<number>):
 
-## Additional entries (if necessary)
-add here more info if necessary
-* QC excluded (N):
-* QC exclusion threshold:
-* Subjects with extreme diagnoses removed:   ← only if relevant
+## Additional info (optional)
+<anything else users should know, e.g.:>
+* QC excluded: <number>
+* QC threshold:
+* Diagnoses excluded:
 ```
 
 <details>
 <summary>Example: FA models</summary>
 
 **Paper:** https://www.sciencedirect.com/science/article/pii/S0006322325013794
+**Github:** https://github.com/ramonacirstian/fa_normative_modeling
 
 **Model**
 * Response variables: Fractional Anisotropy (FA) - 48 white matter tracts (JHU atlas)
@@ -69,15 +70,15 @@ add here more info if necessary
 * PCNtoolkit version: 1.1.2
 
 **Dataset**
-* Total sample (N): 24,915
-* Training set (N): 12,457
-* Test set (N): 12,457
+* Total sample: 24,915
+* Training set: 12,457
+* Test set: 12,457
 * Age range: 0.04 to 100 years
 * Cohorts (5): HCP Baby, HCP Development, HCP Young Adult, HCP Aging, UK Biobank
 
-## Additional entries (if necessary)
-* QC excluded (N): 1
-* QC exclusion threshold: Z-scores > 4 SD
+**Additional info**
+* QC excluded: 1
+* QC threshold: Z-scores > 4 SD
 
 </details>
 
