@@ -1,11 +1,9 @@
 # Uploading a model
 
-The 3 steps are:
+The 3 steps you should do when uploading a new model in SURFDrive (see below for more details for each step):
 
 ![Upload steps](images/pretrained_upload_steps.svg)
 
-
-The steps in more detail:
 
 ## 1. Folder structure
 
