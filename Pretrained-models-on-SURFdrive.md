@@ -34,6 +34,8 @@ Copy, paste and fill in:
 
 Paper: <link>
 Analysis code: <link to GitHub>
+Report issues: https://github.com/predictive-clinical-neuroscience/PCNtoolkit/issues
+Forum: https://neurostars.org/tag/pcntoolkit
 
 ## Model
 * Response variables:
@@ -61,6 +63,10 @@ Analysis code: <link to GitHub>
 **Paper:** https://www.sciencedirect.com/science/article/pii/S0006322325013794
 
 **Github:** https://github.com/ramonacirstian/fa_normative_modeling
+
+**Report issues:** https://github.com/predictive-clinical-neuroscience/PCNtoolkit/issues
+
+**Forum:** https://neurostars.org/tag/pcntoolkit
 
 **Model**
 * Response variables: Fractional Anisotropy (FA) - 48 white matter tracts (JHU atlas)
