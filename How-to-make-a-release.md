@@ -115,6 +115,6 @@ Releases the bug fixes collected on `master` (see [How to backport a bug fix](Ho
 
 If a release is broken (e.g. `import pcntoolkit` fails):
 
-1. Yank it on PyPI: project page → Manage → the release → Options → Yank. `pip install pcntoolkit` then skips it, and `pip install pcntoolkit==<version>` still works.
+1. Yank it on PyPI
 2. Fix the bug on `dev`, backport it, and do a [patch release](#patch-release-bug-fixes-only).
-3. Add a line to the broken version's GitHub Release, e.g. "Broken, use 1.3.1 instead".
+3. Inform the users (e.g., add a line to the broken version's GitHub Release).
