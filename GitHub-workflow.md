@@ -1,6 +1,8 @@
 # Branch naming
 
-We follow a simplified Gitflow workflow<sup>[1](https://nvie.com/posts/a-successful-git-branching-model/)</sup>. We call it simplified since we are using dev and master branches but not the pre-release branches. Bug fixes that cannot wait for the next feature release are copied ("backported") from dev to master, so we can release them more often. This is the backporting strategy that NumPy also uses<sup>[2](https://numpy.org/devdocs/dev/development_workflow.html#backporting)</sup>. See the diagram below:
+We follow a simplified Gitflow workflow<sup>[1](https://nvie.com/posts/a-successful-git-branching-model/)</sup>. We call it simplified since we are using dev and master branches but not the pre-release branches. 
+
+A new feature can take months be implemented and released. However, bug fixes should not wait for that long, we want to release them fast. For this reason we use the "backport" branch like NumPy does<sup>[2](https://numpy.org/devdocs/dev/development_workflow.html#backporting)</sup>. See the diagram below:
 
 ![PCNtoolkit branching model](images/branches.svg)
 

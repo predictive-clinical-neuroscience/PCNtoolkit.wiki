@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 822" width="660" height="822" role="img" aria-label="PCNtoolkit branching model: bug fixes merged into dev are cherry-picked to master via a backport branch and synced back into dev right away; they ship as patch release 1.3.1 while the big feature waits for 1.4.0.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 830" width="700" height="830" role="img" aria-label="PCNtoolkit branching model: bug fixes merged into dev are cherry-picked to master via a backport branch and synced back into dev right away; they ship fast in release 1.3.1 while the big feature waits for 1.4.0.">
 <style>
 text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1d2330; }
 .mono { font-family: Consolas, 'DejaVu Sans Mono', monospace; }
 .lane { stroke: #c9cfd9; stroke-width: 1.5; }
 .lane.new { stroke: #c8382f; stroke-opacity: .5; }
-.lane-t { font-size: 13px; font-weight: 600; }
-.lane-s { font-size: 10.5px; fill: #5d6676; }
+.lane-t { font-size: 17px; font-weight: 600; }
+.lane-s { font-size: 13px; fill: #5d6676; }
 .new-t { fill: #c8382f; }
 .edge { stroke: #1d2330; stroke-width: 1.6; }
 .edge-new { stroke: #c8382f; stroke-width: 2; stroke-dasharray: 5 4; }
@@ -18,12 +18,12 @@ text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1d2330; }
 .devfix { fill: #f2c230; stroke: #c8382f; stroke-width: 3.5; }
 .feat { fill: #2f9e54; }
 .fix { fill: #c8382f; }
-.ver { font-size: 14px; font-weight: 700; }
-.vsub { font-size: 10.5px; fill: #5d6676; }
-.nlabel { font-size: 11.5px; font-weight: 600; fill: #c8382f; }
+.ver { font-size: 18px; font-weight: 700; }
+.vsub { font-size: 13px; fill: #5d6676; }
+.nlabel { font-size: 14px; font-weight: 600; fill: #c8382f; }
 .flabel { font-size: 11px; }
 .elabel { font-size: 10.5px; fill: #5d6676; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
-.elabel-new { font-size: 10.5px; font-weight: 600; fill: #c8382f; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.elabel-new { font-size: 13px; font-weight: 600; fill: #c8382f; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
 .elabel-sync { font-size: 10.5px; font-weight: 600; fill: #1f8fae; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
 .legend { font-size: 11.5px; fill: #5d6676; }
 .box { fill: #f6f7f9; stroke: #c9cfd9; stroke-width: 1.2; }
@@ -38,71 +38,71 @@ text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1d2330; }
 <marker id="n" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah-new" d="M0,0 L10,5 L0,10 z"/></marker>
 <marker id="s" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah-sync" d="M0,0 L10,5 L0,10 z"/></marker>
 </defs>
-<rect width="660" height="822" fill="#ffffff"/>
-<text class="lane-t" x="70" y="24" text-anchor="middle">feature branch</text>
-<line class="lane" x1="70" y1="54" x2="70" y2="812"/>
-<text class="lane-t" x="200" y="24" text-anchor="middle">dev</text>
-<text class="lane-s" x="200" y="40" text-anchor="middle">ongoing work</text>
-<line class="lane" x1="200" y1="54" x2="200" y2="812"/>
-<text class="lane-t new-t" x="330" y="24" text-anchor="middle">backport</text>
-<text class="lane-s new-t" x="330" y="40" text-anchor="middle">bug fixes for a patch release</text>
-<line class="lane new" x1="330" y1="54" x2="330" y2="812"/>
-<text class="lane-t" x="460" y="24" text-anchor="middle">master</text>
-<text class="lane-s" x="460" y="40" text-anchor="middle">release branch</text>
-<line class="lane" x1="460" y1="54" x2="460" y2="812"/>
-<line class="edge" x1="200.0" y1="136.0" x2="200.0" y2="217.0" marker-end="url(#a)"/>
-<line class="edge" x1="200.0" y1="241.0" x2="200.0" y2="327.0" marker-end="url(#a)"/>
-<line class="edge" x1="200.0" y1="351.0" x2="200.0" y2="387.0" marker-end="url(#a)"/>
-<line class="edge" x1="200.0" y1="411.0" x2="200.0" y2="497.0" marker-end="url(#a)"/>
-<line class="edge" x1="200.0" y1="521.0" x2="200.0" y2="602.0" marker-end="url(#a)"/>
-<line class="edge" x1="200.0" y1="626.0" x2="200.0" y2="667.0" marker-end="url(#a)"/>
-<line class="edge" x1="200.0" y1="691.0" x2="200.0" y2="777.0" marker-end="url(#a)"/>
-<line class="edge" x1="460.0" y1="93.0" x2="460.0" y2="289.0" marker-end="url(#a)"/>
-<line class="edge" x1="460.0" y1="309.0" x2="460.0" y2="459.0" marker-end="url(#a)"/>
-<line class="edge" x1="460.0" y1="479.0" x2="460.0" y2="555.0" marker-end="url(#a)"/>
-<line class="edge" x1="460.0" y1="583.0" x2="460.0" y2="725.0" marker-end="url(#a)"/>
-<line class="edge" x1="70.0" y1="181.0" x2="70.0" y2="507.0" marker-end="url(#a)"/>
-<line class="edge" x1="447.2" y1="82.2" x2="212.8" y2="122.8" marker-end="url(#a)"/>
-<line class="edge" x1="189.6" y1="128.6" x2="82.3" y2="165.7" marker-end="url(#a)"/>
-<line class="edge-new" x1="210.6" y1="232.9" x2="317.4" y2="261.6" marker-end="url(#n)"/>
-<text class="elabel-new" x="265" y="238" text-anchor="middle">cherry-pick</text>
-<line class="edge" x1="340.6" y1="267.9" x2="449.4" y2="297.1" marker-end="url(#a)"/>
-<line class="edge-sync" x1="451.1" y1="301.4" x2="212.8" y2="338.0" marker-end="url(#s)"/>
-<line class="edge-new" x1="210.6" y1="402.9" x2="317.4" y2="431.6" marker-end="url(#n)"/>
-<text class="elabel-new" x="265" y="408" text-anchor="middle">cherry-pick</text>
-<line class="edge" x1="340.6" y1="437.9" x2="449.4" y2="467.1" marker-end="url(#a)"/>
-<line class="edge-sync" x1="451.1" y1="471.4" x2="212.8" y2="508.0" marker-end="url(#s)"/>
-<line class="edge-sync" x1="447.2" y1="572.2" x2="212.8" y2="612.8" marker-end="url(#s)"/>
-<line class="edge" x1="76.9" y1="528.5" x2="191.8" y2="669.9" marker-end="url(#a)"/>
-<line class="edge" x1="210.7" y1="682.5" x2="445.4" y2="736.6" marker-end="url(#a)"/>
-<line class="edge-sync" x1="447.2" y1="742.5" x2="212.8" y2="787.5" marker-end="url(#s)"/>
-<circle class="node release" cx="460" cy="80" r="11"/>
-<text class="ver" x="482" y="85">1.3.0</text>
-<text class="vsub" x="482" y="100">release</text>
-<circle class="node dev" cx="200" cy="125" r="9"/>
-<circle class="node feat" cx="70" cy="170" r="9"/>
-<circle class="node devfix" cx="200" cy="230" r="9"/>
-<text class="nlabel" x="185" y="234" text-anchor="end">bug fix A</text>
-<circle class="node fix" cx="330" cy="265" r="9"/>
-<circle class="node mcommit" cx="460" cy="300" r="7"/>
-<text class="vsub" x="482" y="304">no release yet</text>
-<circle class="node dev" cx="200" cy="340" r="9"/>
-<circle class="node devfix" cx="200" cy="400" r="9"/>
-<text class="nlabel" x="185" y="404" text-anchor="end">bug fix B</text>
-<circle class="node fix" cx="330" cy="435" r="9"/>
-<circle class="node mcommit" cx="460" cy="470" r="7"/>
-<text class="vsub" x="482" y="474">no release yet</text>
-<circle class="node dev" cx="200" cy="510" r="9"/>
-<circle class="node feat" cx="70" cy="520" r="9"/>
-<circle class="node release" cx="460" cy="570" r="11"/>
-<text class="ver" x="482" y="575">1.3.1</text>
-<text class="vsub" x="482" y="590">patch release:</text>
-<text class="vsub" x="482" y="603">PR with version + CHANGES</text>
-<circle class="node dev" cx="200" cy="615" r="9"/>
-<circle class="node dev" cx="200" cy="680" r="9"/>
-<circle class="node release" cx="460" cy="740" r="11"/>
-<text class="ver" x="482" y="745">1.4.0</text>
-<text class="vsub" x="482" y="760">feature release:</text>
-<text class="vsub" x="482" y="773">merge dev → master</text>
-<circle class="node dev" cx="200" cy="790" r="9"/>
+<rect width="700" height="830" fill="#ffffff"/>
+<text class="lane-t" x="70" y="26" text-anchor="middle">feature branch</text>
+<line class="lane" x1="70" y1="58" x2="70" y2="818"/>
+<text class="lane-t" x="200" y="26" text-anchor="middle">dev</text>
+<text class="lane-s" x="200" y="45" text-anchor="middle">ongoing work</text>
+<line class="lane" x1="200" y1="58" x2="200" y2="818"/>
+<text class="lane-t new-t" x="330" y="26" text-anchor="middle">backport</text>
+<text class="lane-s new-t" x="330" y="45" text-anchor="middle">fixes to release fast</text>
+<line class="lane new" x1="330" y1="58" x2="330" y2="818"/>
+<text class="lane-t" x="460" y="26" text-anchor="middle">master</text>
+<text class="lane-s" x="460" y="45" text-anchor="middle">release branch</text>
+<line class="lane" x1="460" y1="58" x2="460" y2="818"/>
+<line class="edge" x1="200.0" y1="138.0" x2="200.0" y2="215.0" marker-end="url(#a)"/>
+<line class="edge" x1="200.0" y1="243.0" x2="200.0" y2="325.0" marker-end="url(#a)"/>
+<line class="edge" x1="200.0" y1="353.0" x2="200.0" y2="385.0" marker-end="url(#a)"/>
+<line class="edge" x1="200.0" y1="413.0" x2="200.0" y2="495.0" marker-end="url(#a)"/>
+<line class="edge" x1="200.0" y1="523.0" x2="200.0" y2="600.0" marker-end="url(#a)"/>
+<line class="edge" x1="200.0" y1="628.0" x2="200.0" y2="665.0" marker-end="url(#a)"/>
+<line class="edge" x1="200.0" y1="693.0" x2="200.0" y2="775.0" marker-end="url(#a)"/>
+<line class="edge" x1="460.0" y1="95.0" x2="460.0" y2="287.0" marker-end="url(#a)"/>
+<line class="edge" x1="460.0" y1="311.0" x2="460.0" y2="457.0" marker-end="url(#a)"/>
+<line class="edge" x1="460.0" y1="481.0" x2="460.0" y2="553.0" marker-end="url(#a)"/>
+<line class="edge" x1="460.0" y1="585.0" x2="460.0" y2="723.0" marker-end="url(#a)"/>
+<line class="edge" x1="70.0" y1="183.0" x2="70.0" y2="505.0" marker-end="url(#a)"/>
+<line class="edge" x1="445.2" y1="82.6" x2="214.8" y2="122.4" marker-end="url(#a)"/>
+<line class="edge" x1="187.7" y1="129.3" x2="84.2" y2="165.1" marker-end="url(#a)"/>
+<line class="edge-new" x1="212.6" y1="233.4" x2="315.5" y2="261.1" marker-end="url(#n)"/>
+<text class="elabel-new" x="273" y="232" text-anchor="middle">cherry-pick</text>
+<line class="edge" x1="342.6" y1="268.4" x2="447.4" y2="296.6" marker-end="url(#a)"/>
+<line class="edge-sync" x1="449.1" y1="301.7" x2="214.8" y2="337.7" marker-end="url(#s)"/>
+<line class="edge-new" x1="212.6" y1="403.4" x2="315.5" y2="431.1" marker-end="url(#n)"/>
+<text class="elabel-new" x="273" y="402" text-anchor="middle">cherry-pick</text>
+<line class="edge" x1="342.6" y1="438.4" x2="447.4" y2="466.6" marker-end="url(#a)"/>
+<line class="edge-sync" x1="449.1" y1="471.7" x2="214.8" y2="507.7" marker-end="url(#s)"/>
+<line class="edge-sync" x1="445.2" y1="572.6" x2="214.8" y2="612.4" marker-end="url(#s)"/>
+<line class="edge" x1="78.2" y1="530.1" x2="190.5" y2="668.4" marker-end="url(#a)"/>
+<line class="edge" x1="212.7" y1="682.9" x2="443.4" y2="736.2" marker-end="url(#a)"/>
+<line class="edge-sync" x1="445.3" y1="742.8" x2="214.7" y2="787.2" marker-end="url(#s)"/>
+<circle class="node release" cx="460" cy="80" r="13"/>
+<text class="ver" x="488" y="85">1.3.0</text>
+<text class="vsub" x="488" y="104">release</text>
+<circle class="node dev" cx="200" cy="125" r="11"/>
+<circle class="node feat" cx="70" cy="170" r="11"/>
+<circle class="node devfix" cx="200" cy="230" r="11"/>
+<text class="nlabel" x="182" y="235" text-anchor="end">bug fix A</text>
+<circle class="node fix" cx="330" cy="265" r="11"/>
+<circle class="node mcommit" cx="460" cy="300" r="9"/>
+<text class="vsub" x="488" y="304">no release yet</text>
+<circle class="node dev" cx="200" cy="340" r="11"/>
+<circle class="node devfix" cx="200" cy="400" r="11"/>
+<text class="nlabel" x="182" y="405" text-anchor="end">bug fix B</text>
+<circle class="node fix" cx="330" cy="435" r="11"/>
+<circle class="node mcommit" cx="460" cy="470" r="9"/>
+<text class="vsub" x="488" y="474">no release yet</text>
+<circle class="node dev" cx="200" cy="510" r="11"/>
+<circle class="node feat" cx="70" cy="520" r="11"/>
+<circle class="node release" cx="460" cy="570" r="13"/>
+<text class="ver" x="488" y="575">1.3.1</text>
+<text class="vsub" x="488" y="594">release with bug fixes:</text>
+<text class="vsub" x="488" y="610">PR with version + CHANGES</text>
+<circle class="node dev" cx="200" cy="615" r="11"/>
+<circle class="node dev" cx="200" cy="680" r="11"/>
+<circle class="node release" cx="460" cy="740" r="13"/>
+<text class="ver" x="488" y="745">1.4.0</text>
+<text class="vsub" x="488" y="764">release with new features:</text>
+<text class="vsub" x="488" y="780">merge dev → master</text>
+<circle class="node dev" cx="200" cy="790" r="11"/>
 </svg>
