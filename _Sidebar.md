@@ -7,6 +7,7 @@
 * **Maintainers guide**
   * [Software architecture](Software-architecture)
   * [How to make a release](How-to-make-a-release)
+  * [How to backport a bug fix](How-to-backport-a-bug-fix)
   * [How to test a new Python version](How-to-test-a-new-Python-version)
   * [Reminders to maintainers](Reminders-to-maintainers)
 * **Pretrained models**
