@@ -14,8 +14,10 @@ Backporting is the process of copying new bug fixes from the `dev` branch to the
 
 2. Switch to `dev` and cherry-pick the commit with the bug fixes onto `<github-username>/backport-<PR number>`.
 
-3. **Create Pull Request** from `<github-username>/backport-<PR number>` to `master`. Wait for the tests, then merge it. This does **not** create a release.
+   > To get all the code merged from a PR, you can cherry-pick its merge commit, e.g. `Merge pull request #<PR number> …`.
 
-4. The `release.yml` action then opens the "Merge master back to dev" pull request. Merge it **right away**. Syncing straight away avoids conflicts later.
+3. Create a pull request from `<github-username>/backport-<PR number>` to `master`. Wait for the tests, then merge it.
 
-   > Note: If this pull request conflicts, always keep the `dev` version. `dev` already contains the fix.
+4. Open a PR from `master` to `dev`.
+
+   > Note: If this pull request conflicts, always keep the `dev` version. `dev` already contains the fix. 
