@@ -4,9 +4,9 @@ Backporting is the process of copying new bug fixes from the `dev` branch to the
 
 **Steps**
 
-   > Note: If the fix comes with a migration in `pcntoolkit/util/migration.py`:
-   > - set `introduced_in` to the patch version (e.g. `"1.3.1"`), not the next feature version, **before** merging into `dev`;
-   > - write the migration for the format of the last release (e.g. 1.3.0).
+> Note: If the fix comes with a migration in `pcntoolkit/util/migration.py`:
+> - set `introduced_in` to the patch version (e.g. `"1.3.1"`), not the next feature version, **before** merging into `dev`;
+> - write the migration for the format of the last release (e.g. 1.3.0).
 
 1. Create a branch based on `master`. Name the branch `<github-username>/backport-<PR number>`, e.g. `contsili/backport-560`.
 
