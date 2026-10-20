@@ -17,6 +17,8 @@ We have two kinds of releases:
 
 2. Edit `CHANGES ` file: Add major changes, minor changes and bug fixes.
 
+   > `release.yml` will look for `# Version 1.2.0` title in `CHANGES`
+
 3. Run `python render_citation.py` to generate the list of contributors: This list is generated in the `CITATION.cff` file which is then used by Zenodo and Github to create citations. The contributors include everyone who has contributed since the beginning, and they are ordered by how many lines of code each person has added, from most to least. For known contributors we add the affiliations too.
 
 <img width="600" height="300" alt="Screenshot 2026-03-24 170015" src="https://github.com/user-attachments/assets/e750c418-783e-4633-ac34-9b12b353dabc" />
@@ -95,25 +97,27 @@ For the steps below checkout to the `master` branch:
 When enough bug fixes are backported to `master` (see [How to backport a bug fix](How-to-backport-a-bug-fix)), we can decide to make a patch release.
 
 **Local steps**
-> If a backported fix added a migration, check that its `introduced_in` in `pcntoolkit/util/migration.py` is the patch version (e.g. `"1.3.1"`), on both `master` and `dev`.
+   > If a backported fix added a migration, check that its `introduced_in` in `pcntoolkit/util/migration.py` is the patch version (e.g. `"1.3.1"`), on both `master` and `dev`.
 
 1. Create a branch from `master` (e.g. `<github-username>/release-1.3.1`)
 2. Bump version: Edit `pyproject.toml,` e.g., change version = "1.3.0" to version = "1.3.1"
 3. Edit `CHANGES ` file.
+   > `release.yml` will look for `# Version 1.3.1` title in `CHANGES`
+
 
 **GitHub steps: GitHub release, website, Zenodo**
 
 4. Open a pull request to `master`. The rest are the same as Feature release
 
-> Note: The pull request from master to dev will have conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
+   > Note: The pull request from master to dev will have conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
 
 **PyPI steps**
 
-6. Same as Feature release
+5. Same as Feature release
 
 **Dissemination**
 
-7. Same as Feature release
+6. Same as Feature release
 
 <br>
 
