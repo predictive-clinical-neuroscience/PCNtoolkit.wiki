@@ -96,8 +96,6 @@ For the steps below checkout to the `master` branch:
 
 When enough bug fixes are backported to `master` (see [How to backport a bug fix](How-to-backport-a-bug-fix)), we can decide to make a patch release.
 
-<br>
-
 **Local steps**
    > If a backported fix added a migration, check that its `introduced_in` in `pcntoolkit/util/migration.py` is the patch version (e.g. `"1.3.1"`), on both `master` and `dev`.
 
