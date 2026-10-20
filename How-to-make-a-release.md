@@ -2,7 +2,7 @@ We have two kinds of releases:
 
 | Release | Example | What is released | How to do it|
 |---|---|---|---|
-| [Patch release](#patch-release-bug-fixes-only) (every 1 to 2 months) | 1.3.0 → 1.3.1 | only bug fixes | cherry-pick specific commits from `dev` → `master` |
+| [Patch release](#patch-release-bug-fixes-only) (every 1 to 2 months) | 1.3.0 → 1.3.1 | only bug fixes | merge specific commits from `dev` → `master` |
 | [Feature release](#feature-release) (every 4-6 months) | 1.3.0 → 1.4.0 | bug fixes, new features | merge the whole `dev` → `master` |
 
 # Feature release
@@ -108,7 +108,7 @@ When enough bug fixes are backported to `master` (see [Copying bug fixes from de
 
 **GitHub steps: GitHub release, website, Zenodo**
 
-4. Open a pull request to `master`. The rest are the same as Feature release
+4. Open a pull request from `<github-username>/release-1.3.1` to `master`. The rest are the same as Feature release
 
    > Note: The pull request from master to dev will have conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
 
