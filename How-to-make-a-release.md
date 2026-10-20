@@ -5,6 +5,8 @@ We have two kinds of releases:
 | [Patch release](#patch-release-bug-fixes-only) (every 1 to 2 months) | 1.3.0 → 1.3.1 | only bug fixes | merge specific commits from `dev` → `master` |
 | [Feature release](#feature-release) (every 4-6 months) | 1.3.0 → 1.4.0 | bug fixes, new features | merge the whole `dev` → `master` |
 
+![PCNtoolkit release workflow](images/branches_releases.svg)
+
 # Feature release
 
 **Local steps**
