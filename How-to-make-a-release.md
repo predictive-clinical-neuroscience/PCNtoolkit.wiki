@@ -96,6 +96,8 @@ For the steps below checkout to the `master` branch:
 
 When enough bug fixes are backported to `master` (see [How to backport a bug fix](How-to-backport-a-bug-fix)), we can decide to make a patch release.
 
+<br>
+
 **Local steps**
    > If a backported fix added a migration, check that its `introduced_in` in `pcntoolkit/util/migration.py` is the patch version (e.g. `"1.3.1"`), on both `master` and `dev`.
 
@@ -104,6 +106,7 @@ When enough bug fixes are backported to `master` (see [How to backport a bug fix
 3. Edit `CHANGES ` file.
    > `release.yml` will look for `# Version 1.3.1` title in `CHANGES`
 
+<br>
 
 **GitHub steps: GitHub release, website, Zenodo**
 
@@ -111,9 +114,13 @@ When enough bug fixes are backported to `master` (see [How to backport a bug fix
 
    > Note: The pull request from master to dev will have conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
 
+<br>
+
 **PyPI steps**
 
 5. Same as Feature release
+
+<br>
 
 **Dissemination**
 
