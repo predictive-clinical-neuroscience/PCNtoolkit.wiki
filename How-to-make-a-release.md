@@ -5,8 +5,6 @@ There are two kinds of releases:
 | [Feature release](#feature-release) | 1.3.0 → 1.4.0 | everything on `dev` | `dev` → `master` |
 | [Patch release](#patch-release-bug-fixes-only) | 1.3.0 → 1.3.1 | only bug fixes backported to `master` | `master` |
 
-Version numbers are always `X.Y.Z`. Do not use `.postN` versions anymore.
-
 # Feature release
 
 **Local steps**
