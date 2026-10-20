@@ -40,7 +40,7 @@ We have two kinds of releases:
 
 5. Merge master back to dev. 
 
-> Note: You may need to press the Merge button manually, since the GitHub Action does not have admin privileges.
+> Note: The GitHub Action opens a PR, you still have to merge it manually.
 
 6. Create a [GitHub Release](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/releases/new): Here you can create a new tag that matches the released version (e.g., v1.2.0). Then paste the contents of the CHANGES file there too.
 
