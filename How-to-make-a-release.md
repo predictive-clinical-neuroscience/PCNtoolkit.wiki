@@ -92,22 +92,31 @@ For the steps below checkout to the `master` branch:
 
 # Patch release (bug fixes only)
 
-Releases the bug fixes collected on `master` (see [How to backport a bug fix](How-to-backport-a-bug-fix)), while new features keep waiting on `dev`.
+When enough bug fixes are backported to `master` (see [How to backport a bug fix](How-to-backport-a-bug-fix)), we can decide to make a patch release.
 
 ![Patch release steps](images/patch-release.svg)
 
+**Local steps**
 > If a backported fix added a migration, check that its `introduced_in` in `pcntoolkit/util/migration.py` is the patch version (e.g. `"1.3.1"`), on both `master` and `dev`.
 
-1. Create a branch from `master` (e.g. `<github-username>/release-1.3.1`) and:
-   - bump the version in `pyproject.toml` (e.g. `1.3.0` → `1.3.1`);
-   - add a `# Version 1.3.1` section at the bottom of `CHANGES` listing the fixes.
-2. Open a pull request to `master`. Wait for the tests to pass, then merge it. This _triggers_ `release.yml`, which tags `v1.3.1`, creates the GitHub Release (and so the Zenodo record) and opens the "Merge master back to dev" pull request.
-3. Merge master back to dev.
+1. Create a branch from `master` (e.g. `<github-username>/release-1.3.1`)
+2. Bump version: Edit `pyproject.toml,` e.g., change version = "1.1.0" to version = "1.1.1"
+3. Edit `CHANGES ` file.
+
+**GitHub steps: GitHub release, website, Zenodo**
+
+4. Open a pull request to `master`. Wait for the tests to pass, then merge it. This _triggers_ `release.yml`, which tags `v1.3.1`, creates the GitHub Release (and so the Zenodo record) and opens the "Merge master back to dev" pull request.
+5. Merge master back to dev.
 
    > Note: This pull request conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
 
-4. Do the [PyPI steps](#feature-release) (steps 8–9) from `master`, with the new version number.
-5. Do the Dissemination step (step 10).
+**PyPI steps**
+
+6. Same as Feature release
+
+**Dissemination**
+
+7. Same as Feature release
 
 <br>
 
