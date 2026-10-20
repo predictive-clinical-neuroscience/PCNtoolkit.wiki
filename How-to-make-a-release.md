@@ -108,7 +108,7 @@ When enough bug fixes are backported to `master` (see [How to backport a bug fix
 
 **GitHub steps: GitHub release, website, Zenodo**
 
-4. Open a pull request to `master`. The rest are the same as Feature release
+4. Open a pull request from `<github-username>/release-1.3.1` to `master`. The rest are the same as Feature release
 
    > Note: The pull request from master to dev will have conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
 
