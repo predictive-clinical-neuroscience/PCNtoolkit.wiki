@@ -1,9 +1,9 @@
-There are two kinds of releases:
+We have two kinds of releases:
 
 | Release | Example | What goes in | From |
 |---|---|---|---|
-| [Feature release](#feature-release) (every 4-6 months) | 1.3.0 → 1.4.0 | everything on `dev` | `dev` → `master` |
 | [Patch release](#patch-release-bug-fixes-only) (every 1 to 2 months) | 1.3.0 → 1.3.1 | only bug fixes backported to `master` | `master` |
+| [Feature release](#feature-release) (every 4-6 months) | 1.3.0 → 1.4.0 | everything on `dev` | `dev` → `master` |
 
 # Feature release
 
