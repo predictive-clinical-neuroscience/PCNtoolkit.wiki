@@ -1,8 +1,21 @@
+There are two kinds of releases:
+
+| Release | Example | What goes in | From |
+|---|---|---|---|
+| [Feature release](#feature-release) | 1.3.0 → 1.4.0 | everything on `dev` | `dev` → `master` |
+| [Patch release](#patch-release-bug-fixes-only) | 1.3.0 → 1.3.1 | only bug fixes backported to `master` | `master` |
+
+Version numbers are always `X.Y.Z`. Do not use `.postN` versions anymore.
+
+# Feature release
+
 **Local steps**
 
 > If a new pretrained models migration was added in this release cycle, check that `introduced_in `in every new `@registry.register(...)` in `pcntoolkit/util/migration.py` matches the actual release version number.
 
 1. Bump version: Edit `pyproject.toml,` e.g., change version = "1.1.2" to version = "1.2.0" (or whatever the new version is).
+
+   > Note: `dev` may already have the new version (e.g. set early because `migration.py` needed it). Then skip this step.
 
 2. Edit `CHANGES ` file: Add major changes, minor changes and bug fixes.
 
@@ -76,3 +89,34 @@ For the steps below checkout to the `master` branch:
 **Dissemination**
 
 10. It is a good practice to share the release in [Neurostars](https://neurostars.org/tags/c/announcements/6/pcntoolkit/1106) and inform users to upgrade the package with: `pip install --upgrade pcntoolkit`
+
+<br>
+
+# Patch release (bug fixes only)
+
+Releases the bug fixes collected on `master` (see [How to backport a bug fix](How-to-backport-a-bug-fix)), while new features keep waiting on `dev`.
+
+![Patch release steps](images/patch-release.svg)
+
+> If a backported fix added a migration, check that its `introduced_in` in `pcntoolkit/util/migration.py` is the patch version (e.g. `"1.3.1"`), on both `master` and `dev`.
+
+1. Create a branch from `master` (e.g. `<github-username>/release-1.3.1`) and:
+   - bump the version in `pyproject.toml` (e.g. `1.3.0` → `1.3.1`);
+   - add a `# Version 1.3.1` section at the bottom of `CHANGES` listing the fixes.
+2. Open a pull request to `master`. Wait for the tests to pass, then merge it. This _triggers_ `release.yml`, which tags `v1.3.1`, creates the GitHub Release (and so the Zenodo record) and opens the "Merge master back to dev" pull request.
+3. Merge master back to dev.
+
+   > Note: This pull request conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
+
+4. Do the [PyPI steps](#feature-release) (steps 8–9) from `master`, with the new version number.
+5. Do the Dissemination step (step 10).
+
+<br>
+
+# Broken release
+
+If a release is broken (e.g. `import pcntoolkit` fails):
+
+1. Yank it on PyPI: project page → Manage → the release → Options → Yank. `pip install pcntoolkit` then skips it, and `pip install pcntoolkit==<version>` still works.
+2. Fix the bug on `dev`, backport it, and do a [patch release](#patch-release-bug-fixes-only).
+3. Add a line to the broken version's GitHub Release, e.g. "Broken, use 1.3.1 instead".
