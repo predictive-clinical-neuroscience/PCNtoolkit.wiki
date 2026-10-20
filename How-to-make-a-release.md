@@ -94,21 +94,18 @@ For the steps below checkout to the `master` branch:
 
 When enough bug fixes are backported to `master` (see [How to backport a bug fix](How-to-backport-a-bug-fix)), we can decide to make a patch release.
 
-![Patch release steps](images/patch-release.svg)
-
 **Local steps**
 > If a backported fix added a migration, check that its `introduced_in` in `pcntoolkit/util/migration.py` is the patch version (e.g. `"1.3.1"`), on both `master` and `dev`.
 
 1. Create a branch from `master` (e.g. `<github-username>/release-1.3.1`)
-2. Bump version: Edit `pyproject.toml,` e.g., change version = "1.1.0" to version = "1.1.1"
+2. Bump version: Edit `pyproject.toml,` e.g., change version = "1.3.0" to version = "1.3.1"
 3. Edit `CHANGES ` file.
 
 **GitHub steps: GitHub release, website, Zenodo**
 
-4. Open a pull request to `master`. Wait for the tests to pass, then merge it. This _triggers_ `release.yml`, which tags `v1.3.1`, creates the GitHub Release (and so the Zenodo record) and opens the "Merge master back to dev" pull request.
-5. Merge master back to dev.
+4. Open a pull request to `master`. The rest are the same as Feature release
 
-   > Note: This pull request conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
+> Note: The pull request from master to dev will have conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
 
 **PyPI steps**
 
