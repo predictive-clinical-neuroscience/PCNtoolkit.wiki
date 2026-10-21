@@ -62,7 +62,7 @@ For the steps below checkout to the `master` branch:
 
 9. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*1.2.0*`. It will ask for your user's API token. 
 
-   > **Note 1**: To make an API token, go to your PyPI account settings and generate one, then create a file in `$HOME/.pypirc` (`$HOME/` is          >`C:/Users/user` in Windows) and add the token in there:
+   > **Note 1**: To make an API token, go to your PyPI account settings and generate one, then create a file in `$HOME/.pypirc` (`$HOME/` is `C:/Users/user` in Windows) and add the token in there:
    >
    >  ```bash
    >    [pypi]
