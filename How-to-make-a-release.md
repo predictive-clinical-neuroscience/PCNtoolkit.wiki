@@ -29,7 +29,14 @@ We have two kinds of releases:
 
 **GitHub steps: GitHub release, website, Zenodo**
 
-4. Merge dev to master. This merge to master _triggers_ the webhook and rebuilds the stable website AND _triggers_ **a github action (`release.yml`) that performs steps 5 and 6**.
+4. Merge dev to master. This merge to master _triggers_ the webhook to rebuild the stable website AND _triggers_ **a github action (`release.yml`) that performs steps 5 and 6**.
+
+   
+   > For the GH action to work you need to merge: 
+   > - the new version in `pyproject.toml`
+   > - a `# Version X.Y.Z` section for that version in `CHANGES`
+   >
+   > If you forgot one of them, add it with a pull request to `master`. Then go to Actions → Release → Run workflow, choose the `master` branch, and press Run.
 
    > Note: Wait for the tests to pass and finish the merge of the PR from dev to master before going to the next steps. Otherwise you will tag and release the old `master` branch in the next step.
 
@@ -37,10 +44,9 @@ We have two kinds of releases:
 
    <img width="700" height="250" alt="image" src="https://github.com/user-attachments/assets/c85ef61f-4aad-45d1-8d84-be334b9e0a6d" />
 
-
 5. Merge master back to dev. 
 
-> Note: The GitHub Action opens a PR, you still have to merge it manually.
+   > Note: The GitHub Action opens a PR, you still have to merge it manually.
 
 6. Create a [GitHub Release](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/releases/new): Here you can create a new tag that matches the released version (e.g., v1.2.0). Then paste the contents of the CHANGES file there too.
 
