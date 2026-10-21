@@ -62,36 +62,36 @@ For the steps below checkout to the `master` branch:
 
 9. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*1.2.0*`. It will ask for your user's API token. 
 
-> **Note 1**: To make an API token, go to your PyPI account settings and generate one, then create a file in `$HOME/.pypirc` (`$HOME/` is >`C:/Users/user` in Windows) and add the token in there:
->
->  ```bash
->    [pypi]
->     username = __token__
->     password = <add your token here>
->   ```
+   > **Note 1**: To make an API token, go to your PyPI account settings and generate one, then create a file in `$HOME/.pypirc` (`$HOME/` is          >`C:/Users/user` in Windows) and add the token in there:
+   >
+   >  ```bash
+   >    [pypi]
+   >     username = __token__
+   >     password = <add your token here>
+   >   ```
 
-> **Note 2:** When you upload with `twine upload dist/*1.2.0*`, it is automatically checked what the package is in the .toml file and PyPI uploads it in the right project (in this case the PCNtoolkit PyPI project).
+   > **Note 2:** When you upload with `twine upload dist/*1.2.0*`, it is automatically checked what the package is in the .toml file and PyPI uploads it in the right project (in this case the PCNtoolkit PyPI project).
 
-> **Note 3:** To make sure the release is ready to go, you can install the pcntoolkit in a new venv and run a BLR and HBR tutorial:
->
-> ```bash
-> conda create -n test_120 python=3.12
-> conda activate test_120 
-> ```
->
-> Install packages:
->
->```bash
-> conda install -c conda-forge m2w64-toolchain libpython # windows only
-> pip install dist/pcntoolkit-1.2.0-py3-none-any.whl
-> ```
->
-> Once done, clean up with:
->
-> ```bash
-> conda deactivate
-> conda remove -n test-env --all
-> ```
+   > **Note 3:** To make sure the release is ready to go, you can install the pcntoolkit in a new venv and run a BLR and HBR tutorial:
+   >
+   > ```bash
+   > conda create -n test_120 python=3.12
+   > conda activate test_120 
+   > ```
+   >
+   > Install packages:
+   >
+   >```bash
+   > conda install -c conda-forge m2w64-toolchain libpython # windows only
+   > pip install dist/pcntoolkit-1.2.0-py3-none-any.whl
+   > ```
+   >
+   > Once done, clean up with:
+   >
+   > ```bash
+   > conda deactivate
+   > conda remove -n test-env --all
+   > ```
 <br>
 
 **Dissemination**
