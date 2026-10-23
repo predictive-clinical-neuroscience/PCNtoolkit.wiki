@@ -4,6 +4,8 @@ If you are not able to install WSL, there is still possibility to contribute fro
 
 ### 1.1 Install g++ compiler
 
+> We tested Pytensor 3 released the summer of 2026 and we see that even without g++ the HBR fit is as fast as with g++. The reason seems to be that Pytensor 3 moved to Numba backend and g++ (C backend) is not necessary anymore. For more info see [this PR](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/pull/571#issuecomment-6368184143).
+
 ```bash
 conda install -c conda-forge m2w64-toolchain libpython
 ```
