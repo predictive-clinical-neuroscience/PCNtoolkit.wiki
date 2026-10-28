@@ -39,13 +39,15 @@ This step also copies the Jupyter notebooks into the `doc/` folder without any p
 
 3. In the ipynb, always add an empty line before bullet points to make sure they are displayed in the website correctly.
 
-4. Add `;` at the end of every `fit` and `predict` call to avoid printing large outputs that clutter the notebook: 
+4. In the ipynb, when adding manually an image keep its descriptions under 60 characters, e.g., `![Fig. 1: z-diff score](../doc/_static/zdiff.png)`. Longer ones get split over two lines during conversion and the image disappears from the website.
+
+5. Add `;` at the end of every `fit` and `predict` call to avoid printing large outputs that clutter the notebook: 
  
    ```python
    baseline_model.fit_predict(train_all, test_all);
    ```
 
-5. Set `progressbar=False` to prevent progress output from cluttering the notebook when HBR is running:  
+6. Set `progressbar=False` to prevent progress output from cluttering the notebook when HBR is running:  
 
    ```python
    template_hbr = HBR(
@@ -60,6 +62,6 @@ This step also copies the Jupyter notebooks into the `doc/` folder without any p
    )
    ```
 
-6. Do not rename the ipynb's e.g., keep `12_federated_learning.ipynb` as it is. Links on the website, Google indexing, and internal notebook references all depend on this filename. Renaming it will break those links.  
+7. Do not rename the ipynb's e.g., keep `12_federated_learning.ipynb` as it is. Links on the website, Google indexing, and internal notebook references all depend on this filename. Renaming it will break those links.  
 
    > TODO: find a better way to manage internal notebook references (e.g., using global constants?).
