@@ -8,20 +8,46 @@ The 3 steps you should do when uploading a new model in SURFDrive (see below for
 ## 1. Folder structure
 
 ```
-braincharts_v1.x.x_release2/
-└── sMRI/
-    └── BLRw_ct_DES/
-        ├── changelog.md                      ← what changed in each version
-        ├── 1.0/                              ← the version
-        │   ├── README.md                     ← model info for this version
-        │   └── BLRw_ct_DES_67K_89sites.zip
-        └── 1.1/                              ← new version, more subjects
-            ├── README.md
-            └── BLRw_ct_DES_70K_90sites.zip
+braincharts_v1.x.x_versioned/
+├── models/
+│   └── sMRI/                                            ← sMRI, dMRI or fMRI
+│       └── meas-thickness_atlas-DES_alg-BLRw_model/
+│           ├── CHANGES.md                               ← what changed in each version
+│           ├── 1.0/                                     ← the version
+│           │   ├── README.md                            ← model info for this version
+│           │   └── meas-thickness_atlas-DES_alg-BLRw_model.zip
+│           └── 1.1/                                     ← new version, more subjects
+│               ├── README.md
+│               └── meas-thickness_atlas-DES_alg-BLRw_model.zip
+└── correlation_matrices/                                ← same layout, for longitudinal models
+    └── sMRI/
+        └── meas-thickness_atlas-DES_corrmat/
 ```
 
 * Never overwrite an existing version folder. Make a new one.
-* Also do not change the name of the model folder e.g., keep it `BLRw_ct_DES/`
+* Also do not change the name of the model folder e.g., keep it `meas-thickness_atlas-DES_alg-BLRw_model/`
+* Put exactly one zip in each version folder, with the same name as the model folder.
+
+### Naming
+
+```
+meas-<measure>_atlas-<atlas>[_sw-<software>][_ref-<population>]_alg-<algorithm>_model
+```
+
+| Key   | Meaning                               | Values                          |
+|-------|---------------------------------------|---------------------------------|
+| meas  | What is modelled                      | thickness, area, volume, fa, fc |
+| atlas | How the brain is divided into regions | DES, DK, aseg, JHU, Yeo17       |
+| alg   | Algorithm                             | BLRw, HBRSHASHb                 |
+
+Optional keys:
+
+| Key | Meaning                                          | Example values          |
+|-----|--------------------------------------------------|-------------------------|
+| sw  | Software that produced the input measures        | FS7, FastSurfer2, ANTs2 |
+| ref | Reference population, if not the lifespan sample | infant, elderly, MDD    |
+
+* Correlation matrices: `meas-<measure>_atlas-<atlas>_corrmat` (no `alg` key).
 
 ## 2. README.md
 
@@ -45,7 +71,7 @@ Forum: https://neurostars.org/tag/pcntoolkit
 * PCNtoolkit version:
 
 ## Dataset
-* Training set: <number>
+* Training set: <number of scans>
 * Age range:
 * Preprocessing software:
 * Cohorts (<number>):
@@ -57,32 +83,33 @@ Forum: https://neurostars.org/tag/pcntoolkit
 * QC threshold:
 * Diagnoses excluded:
 * Sex coding: <e.g. 1 is M, 0 is F)
+* Sex coding: <only if coded as numbers, e.g. 1 is M, 0 is F>
 ```
 
 <details>
 <summary>Example: FA models</summary>
 
 ```
+# meas-fa_atlas-JHU_alg-BLRw_model 1.0
+
 Paper: https://www.sciencedirect.com/science/article/pii/S0006322325013794
-
-Github: https://github.com/ramonacirstian/fa_normative_modeling
-
+Analysis code: https://github.com/ramonacirstian/fa_normative_modeling
 Report issues: https://github.com/predictive-clinical-neuroscience/PCNtoolkit/issues
-
 Forum: https://neurostars.org/tag/pcntoolkit
 
 ## Model
 * Response variables: Fractional Anisotropy (FA) - 48 white matter tracts (JHU atlas)
-* Covariates: Age
-* Batch effects:  Sex, Site, dummy-coded Race (alternative models exclude Race)
+* Response variables: 48: mean FA of the 48 JHU white-matter tracts
+* Covariates: age
+* Batch effects: sex, site
 * Algorithm: Bayesian linear regression with SinhArcsinh warp
 * PCNtoolkit version: 1.1.2
 
 ## Dataset
-* Training set: 24,916
-* Age range: 0.04 to 100 years
+* Training set: 24,913 scans
+* Age range: 0.17 to 100 years
 * Preprocessing software: TBSS v1.0
-* Cohorts (5): HCP Baby, HCP Development, HCP Young Adult, HCP Aging, UK Biobank
+* Cohorts (6): HCP Baby, HCP Development, HCP Young Adult, HCP Aging, HCP Early Psychosis, UK Biobank
 * Sites (19): UKB_11025, UKB_11027, UKB_11026, HCPYA_Washington, HCPD_UCLA, HCPD_WashU, HCPD_Harvard, HCPA_3002, HCPA_3004, HCPB_UMN, HCPA_3003, HCPD_UMinn, HCPB_UNC, HCPA_3005, UKB_11028, HCPEP_3010, HCPEP_3011, HCPEP_3012, HCPEP_3013
 
 ## Additional info
@@ -92,20 +119,19 @@ Forum: https://neurostars.org/tag/pcntoolkit
 
 </details>
 
-## 3. changelog.md
+## 3. CHANGES.md
 
-IMPORTANT: When you delete a version, say why in `changelog.md`.
+IMPORTANT: When you delete a version, say why in `CHANGES.md`.
 
 ```markdown
-## 1.0 (2026-09-29)
-First version (67K, 89 sites).
+## 1.0 (29-09-2026)
+* First version (67,720 scans, 89 sites).
 
-## 1.1 (2026-10-15)
-Added 3K subjects from 1 new site (70K, 90 sites).
+## 1.1 (15-10-2026)
+* Added 3K subjects from 1 new site (70,720 scans, 90 sites).
 
-## 1.0 removed (2026-11-01)
-Reason: QC error in site X. Use 1.1.
-
+## 1.0 removed (01-11-2026)
+* Reason: QC error in site X. Use 1.1.
 ```
 
 # Using a model 
@@ -114,4 +140,3 @@ Reason: QC error in site X. Use 1.1.
 * Users never type a SURFdrive path. Only `fetch_models` knows the paths, so if folders change we fix it once for everyone.
 
 ![How fetch_models works](images/pretrained_fetch_models.svg)
-
