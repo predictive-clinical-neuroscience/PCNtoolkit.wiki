@@ -45,8 +45,6 @@ Forum: https://neurostars.org/tag/pcntoolkit
 
 ## Dataset
 * Total sample: <number>
-* Training set: <number>
-* Test set: <number>
 * Age range:
 * Cohorts (<number>):
 
