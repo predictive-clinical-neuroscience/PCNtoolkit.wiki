@@ -49,6 +49,7 @@ Forum: https://neurostars.org/tag/pcntoolkit
 * Age range:
 * Cohorts (<number>):
 * Sites (N):
+* Preprocessing software:
 
 ## Additional info (optional)
 <!-- Anything else users should know. Examples: -->
@@ -61,6 +62,7 @@ Forum: https://neurostars.org/tag/pcntoolkit
 <details>
 <summary>Example: FA models</summary>
 
+```
 **Paper:** https://www.sciencedirect.com/science/article/pii/S0006322325013794
 
 **Github:** https://github.com/ramonacirstian/fa_normative_modeling
@@ -82,9 +84,11 @@ Forum: https://neurostars.org/tag/pcntoolkit
 * Cohorts (5): HCP Baby, HCP Development, HCP Young Adult, HCP Aging, UK Biobank
 * Sites (19): UKB_11025, UKB_11027, UKB_11026, HCPYA_Washington, HCPD_UCLA, HCPD_WashU, HCPD_Harvard, HCPA_3002, HCPA_3004, HCPB_UMN, HCPA_3003, HCPD_UMinn, HCPB_UNC, HCPA_3005, UKB_11028, HCPEP_3010, HCPEP_3011, HCPEP_3012, HCPEP_3013
 * Preprocessing software: TBSS v1.0
+
 **Additional info**
 * QC excluded: 1
 * QC threshold: Z-scores > 4 SD
+```
 
 </details>
 
