@@ -29,7 +29,7 @@ braincharts_v1.x.x_versioned/
 * Put exactly one zip in each version folder, with the same name as the model folder.
 
 <details>
-<summary>### Standardised BIDS-like naming </summary>
+<summary> **Standardised BIDS-like naming** </summary>
 
 ```
 meas-<measure>_atlas-<atlas>[_sw-<software>][_ref-<population>]_alg-<algorithm>_model
