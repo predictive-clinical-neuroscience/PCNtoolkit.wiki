@@ -97,7 +97,7 @@ Report issues: https://github.com/predictive-clinical-neuroscience/PCNtoolkit/is
 Forum: https://neurostars.org/tag/pcntoolkit
 
 ## Model
-* Response variables: Fractional Anisotropy (FA) - 48 white matter tracts (JHU atlas)
+* Response variables: 48 white matter tracts (JHU atlas), mean Fractional Anisotropy (FA).
 * Response variables: 48: mean FA of the 48 JHU white-matter tracts
 * Covariates: age
 * Batch effects: sex, site
