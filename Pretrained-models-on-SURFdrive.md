@@ -82,7 +82,6 @@ Forum: https://neurostars.org/tag/pcntoolkit
 * QC excluded: <number>
 * QC threshold:
 * Diagnoses excluded:
-* Sex coding: <e.g. 1 is M, 0 is F)
 * Sex coding: <only if coded as numbers, e.g. 1 is M, 0 is F>
 ```
 
