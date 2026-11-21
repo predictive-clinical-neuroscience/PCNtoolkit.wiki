@@ -11,6 +11,7 @@ The 3 steps you should do when uploading a new model in SURFDrive (see below for
 braincharts_v1.x.x_versioned/
 ├── models/
 │   └── sMRI/                                            ← sMRI, dMRI or fMRI
+│       ├── README.md                                    ← names and values used in this modality
 │       └── meas-thickness_atlas-DES_alg-BLRw_model/
 │           ├── CHANGES.md                               ← what changed in each version
 │           ├── 1.0/                                     ← the version
@@ -32,21 +33,23 @@ braincharts_v1.x.x_versioned/
 <summary> <strong>Standardised BIDS-like naming</strong> </summary>
 
 ```
-meas-<measure>_atlas-<atlas>[_sw-<software>][_ref-<population>]_alg-<algorithm>_model
+meas-<measure>_atlas-<atlas>[_extracov-<extra>][_sw-<software>][_ref-<population>][_desc-<variant>]_alg-<algorithm>_model
 ```
 
-| Key   | Meaning                               | Values                          |
-|-------|---------------------------------------|---------------------------------|
-| meas  | What is modelled                      | thickness, area, volume, fa, fc |
-| atlas | How the brain is divided into regions | DES, DK, aseg, JHU, Yeo17       |
-| alg   | Algorithm                             | BLRw, HBRSHASHb                 |
+| Key   | Meaning                               | Values                                            |
+|-------|---------------------------------------|---------------------------------------------------|
+| meas  | What is modelled                      | thickness, area, volume, fa, fc                   |
+| atlas | How the brain is divided into regions | DES, DK, aseg, JHU, Yeo17, vox (voxelwise models) |
+| alg   | Algorithm                             | BLRw, HBRSHASHb                                   |
 
 Optional keys:
 
-| Key | Meaning                                          | Example values          |
-|-----|--------------------------------------------------|-------------------------|
-| sw  | Software that produced the input measures        | FS7, FastSurfer2, ANTs2 |
-| ref | Reference population, if not the lifespan sample | infant, elderly, MDD    |
+| Key      | Meaning                                                    | Example values          |
+|----------|------------------------------------------------------------|-------------------------|
+| extracov | Extra covariates or batch effects beyond age, sex and site | race, eTIV              |
+| sw       | Software that produced the input measures                  | FS7, FastSurfer2, ANTs2 |
+| ref      | Reference population, if not the lifespan sample           | infant, elderly, MDD    |
+| desc     | Any other detail, not covered by the keys above            | unsmoothed              |
 
 * Correlation matrices: `meas-<measure>_atlas-<atlas>_corrmat` (no `alg` key).
 
@@ -100,8 +103,7 @@ Report issues: https://github.com/predictive-clinical-neuroscience/PCNtoolkit/is
 Forum: https://neurostars.org/tag/pcntoolkit
 
 ## Model
-* Response variables: 48 white matter tracts (JHU atlas), mean Fractional Anisotropy (FA).
-* Response variables: 48: mean FA of the 48 JHU white-matter tracts
+* Response variables: 48 white matter tracts (JHU atlas), mean Fractional Anisotropy (FA)
 * Covariates: age
 * Batch effects: sex, site
 * Algorithm: Bayesian linear regression with SinhArcsinh warp
