@@ -44,7 +44,7 @@ Forum: https://neurostars.org/tag/pcntoolkit
 * PCNtoolkit version:
 
 ## Dataset
-* Total sample: <number>
+* Training set (N): <number>
 * Age range:
 * Cohorts (<number>):
 
