@@ -63,29 +63,29 @@ Forum: https://neurostars.org/tag/pcntoolkit
 <summary>Example: FA models</summary>
 
 ```
-**Paper:** https://www.sciencedirect.com/science/article/pii/S0006322325013794
+Paper: https://www.sciencedirect.com/science/article/pii/S0006322325013794
 
-**Github:** https://github.com/ramonacirstian/fa_normative_modeling
+Github: https://github.com/ramonacirstian/fa_normative_modeling
 
-**Report issues:** https://github.com/predictive-clinical-neuroscience/PCNtoolkit/issues
+Report issues: https://github.com/predictive-clinical-neuroscience/PCNtoolkit/issues
 
-**Forum:** https://neurostars.org/tag/pcntoolkit
+Forum: https://neurostars.org/tag/pcntoolkit
 
-**Model**
+## Model
 * Response variables: Fractional Anisotropy (FA) - 48 white matter tracts (JHU atlas)
 * Covariates: Age
 * Batch effects:  Sex, Site, dummy-coded Race (alternative models exclude Race)
 * Algorithm: Bayesian linear regression with SinhArcsinh warp
 * PCNtoolkit version: 1.1.2
 
-**Dataset**
+## Dataset
 * Training set: 24,916
 * Age range: 0.04 to 100 years
 * Cohorts (5): HCP Baby, HCP Development, HCP Young Adult, HCP Aging, UK Biobank
 * Sites (19): UKB_11025, UKB_11027, UKB_11026, HCPYA_Washington, HCPD_UCLA, HCPD_WashU, HCPD_Harvard, HCPA_3002, HCPA_3004, HCPB_UMN, HCPA_3003, HCPD_UMinn, HCPB_UNC, HCPA_3005, UKB_11028, HCPEP_3010, HCPEP_3011, HCPEP_3012, HCPEP_3013
 * Preprocessing software: TBSS v1.0
 
-**Additional info**
+## Additional info
 * QC excluded: 1
 * QC threshold: Z-scores > 4 SD
 ```
