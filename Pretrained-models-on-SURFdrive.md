@@ -28,7 +28,8 @@ braincharts_v1.x.x_versioned/
 * Also do not change the name of the model folder e.g., keep it `meas-thickness_atlas-DES_alg-BLRw_model/`
 * Put exactly one zip in each version folder, with the same name as the model folder.
 
-### Naming
+<details>
+<summary>### Standardised BIDS-like naming </summary>
 
 ```
 meas-<measure>_atlas-<atlas>[_sw-<software>][_ref-<population>]_alg-<algorithm>_model
@@ -48,6 +49,8 @@ Optional keys:
 | ref | Reference population, if not the lifespan sample | infant, elderly, MDD    |
 
 * Correlation matrices: `meas-<measure>_atlas-<atlas>_corrmat` (no `alg` key).
+
+</details>
 
 ## 2. README.md
 
