@@ -144,3 +144,30 @@ IMPORTANT: When you delete a version, say why in `CHANGES.md`.
 * Users never type a SURFdrive path. Only `fetch_models` knows the paths, so if folders change we fix it once for everyone.
 
 ![How fetch_models works](images/pretrained_fetch_models.svg)
+
+<details>
+<summary><b>Future migration: git + git-annex + versioned storage</b></summary>
+
+**What changes**
+- Each model is reduced to two files, without the model folder and the version folder:
+  `models/sMRI/meas-thickness_atlas-DES_alg-HBRSHASHb_model.zip` and `..._README.md`
+- `CHANGES.md` is dropped. Version history moves to git: one commit and one tag per release.
+- The files live in a GitHub repo (git-annex tracks the zips). The zips themselves are stored in a versioned S3 bucket (e.g. SURF Object Store) that shows only the latest version and keeps older ones.
+- New models and versions come in as pull requests. A maintainer reviews and publishes.
+
+**Why**
+- Cleaner browsing, less nesting
+- Diffs of READMEs and models in every PR
+- Open to the wider community: anyone can propose a model through a PR
+- Review before anything is published
+- Existing DataLad/git-annex tools for downloading, checksums and old versions
+
+**How, without disrupting users**
+- Model names and version numbers stay the same.
+- Every existing version is replayed as its own commit, using its `CHANGES.md` entry as the commit message, its release date, and a tag.
+- `fetch_models(name, version)` keeps working: only the download links in the registry change.
+- The current SURFdrive share stays online, read-only, with a README pointing to the new location. `braincharts_v1.x.x` is never touched.
+
+**Prerequisite:** a public, versioned S3 bucket (ask Radboudumc IT / SURF).
+
+</details>
