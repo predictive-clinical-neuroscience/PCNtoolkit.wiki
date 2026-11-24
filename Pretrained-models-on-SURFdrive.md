@@ -10,7 +10,7 @@ The 3 steps you should do when uploading a new model in SURFDrive (see below for
 ```
 braincharts_v1.x.x_versioned/
 ├── models/
-│   └── sMRI/                                            ← sMRI, dMRI or fMRI
+│   └── anat/                                            ← modality folder: e.g., anat = sMRI
 │       ├── README.md                                    ← names and values used in this modality
 │       └── meas-thickness_atlas-DES_alg-BLRw_model/
 │           ├── CHANGES.md                               ← what changed in each version
@@ -21,7 +21,7 @@ braincharts_v1.x.x_versioned/
 │               ├── README.md
 │               └── meas-thickness_atlas-DES_alg-BLRw_model.zip
 └── correlation_matrices/                                ← same layout, for longitudinal models
-    └── sMRI/
+    └── anat/
         └── meas-thickness_atlas-DES_corrmat/
 ```
 
