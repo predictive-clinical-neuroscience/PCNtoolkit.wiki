@@ -152,6 +152,7 @@ IMPORTANT: When you delete a version, say why in `CHANGES.md`.
 - We remove two folder layers and user browses only the latest model:
   `models/sMRI/meas-thickness_atlas-DES_alg-HBRSHASHb_model.zip` and `..._README.md` 
 - `CHANGES.md` is dropped. Version history moves to git: one commit and one tag per release.
+- current READMEs describing the model become machine-readable JSON sidecars (`<model_name>.json`, BIDS-style). It can be generated mostly from `normative_model.json` by a script, easy to review and and check automatically. Keep in mind that it is more restricted though, e.g. needs specific fields so that the scripts and checks work well.
 - The files is tracked by GitHub. The zips themselves are stored in a versioned S3 bucket (e.g. SURF Object Store) that shows only the latest version and keeps older ones (SURFdrive cant do that, that is why we need S3 bucket with versioning e.g., how OpenNeuro does it).
 - New models and versions come in as pull requests. A maintainer reviews and publishes.
 
