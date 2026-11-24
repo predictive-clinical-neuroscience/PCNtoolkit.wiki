@@ -158,8 +158,9 @@ IMPORTANT: When you delete a version, say why in `CHANGES.md`.
 **Why**
 - Open to the wider community: anyone can propose a model through a PR (easy to do: they add new model in a drive folder and share it in the PR + add a new readme, no need for them to use git annex)
 - Cleaner browsing, less nesting
-- Diffs of READMEs and models in every PR
+- Moving away from personal SURFdrive account that will close when employee leave the RUMC
 - Review before anything is published
+- Diffs of READMEs and models in every PR
 - Existing DataLad/git-annex tools for downloading, checksums and old versions
 
 **How, without disrupting users**
