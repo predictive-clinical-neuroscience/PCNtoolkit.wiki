@@ -12,35 +12,37 @@ braincharts_v1.x.x_versioned/
 ├── models/
 │   └── anat/                                            ← modality folder: e.g., anat = sMRI
 │       ├── README.md                                    ← names and values used in this modality
-│       └── meas-thickness_atlas-DES_alg-BLRw_model/
+│       └── meas-thickness_atlas-DES_alg-BLRw/
 │           ├── CHANGES.md                               ← what changed in each version
 │           ├── 1.0/                                     ← the version
 │           │   ├── README.md                            ← model info for this version
-│           │   └── meas-thickness_atlas-DES_alg-BLRw_model.zip
+│           │   └── meas-thickness_atlas-DES_alg-BLRw.zip
 │           └── 1.1/                                     ← new version, more subjects
 │               ├── README.md
-│               └── meas-thickness_atlas-DES_alg-BLRw_model.zip
+│               └── meas-thickness_atlas-DES_alg-BLRw.zip
 └── correlation_matrices/                                ← same layout, for longitudinal models
     └── anat/
         └── meas-thickness_atlas-DES_corrmat/
 ```
 
 * Never overwrite an existing version folder. Make a new one.
-* Also do not change the name of the model folder e.g., keep it `meas-thickness_atlas-DES_alg-BLRw_model/`
+* Also do not change the name of the model folder e.g., keep it `meas-thickness_atlas-DES_alg-BLRw/`
 * Put exactly one zip in each version folder, with the same name as the model folder.
 
 <details>
 <summary> <strong>Standardised BIDS-like naming</strong> </summary>
 
 ```
-meas-<measure>_atlas-<atlas>[_extracov-<extra>][_sw-<software>][_ref-<population>][_desc-<variant>]_alg-<algorithm>_model
+meas-<measure>_atlas-<atlas>[_extracov-<extra>][_sw-<software>][_ref-<population>][_desc-<variant>]_alg-<algorithm>
 ```
 
-| Key   | Meaning                               | Values                                            |
-|-------|---------------------------------------|---------------------------------------------------|
-| meas  | What is modelled                      | thickness, area, volume, fa, fc                   |
-| atlas | How the brain is divided into regions | DES, DK, aseg, JHU, Yeo17, vox (voxelwise models) |
-| alg   | Algorithm                             | BLRw, HBRSHASHb                                   |
+| Key   | Meaning                               | Values                                                          |
+|-------|---------------------------------------|-----------------------------------------------------------------|
+| meas  | What is modelled                      | thickness, area, SCvolume, GMvolume, WMvolume, jacobian, fa, fc |
+| atlas | How the brain is divided into regions | DES, DK, aseg, JHU, Yeo17, vox (voxelwise models)               |
+| alg   | Algorithm                             | BLRw, HBRSHASHb                                                 |
+
+* Volumes: `SCvolume` = subcortical, `GMvolume` = grey matter, `WMvolume` = white matter.
 
 Optional keys:
 
@@ -51,7 +53,7 @@ Optional keys:
 | ref      | Reference population, if not the lifespan sample           | infant, elderly, MDD    |
 | desc     | Any other detail, not covered by the keys above            | unsmoothed              |
 
-* Correlation matrices: `meas-<measure>_atlas-<atlas>_corrmat` (no `alg` key).
+* Models have no suffix. Correlation matrices end in `_corrmat` and have no `alg` key: `meas-<measure>_atlas-<atlas>_corrmat`.
 
 </details>
 
@@ -95,7 +97,7 @@ Forum: https://neurostars.org/tag/pcntoolkit
 <summary>Example: FA models</summary>
 
 ```
-# meas-fa_atlas-JHU_alg-BLRw_model 1.0
+# meas-fa_atlas-JHU_alg-BLRw 1.0
 
 Paper: https://www.sciencedirect.com/science/article/pii/S0006322325013794
 Analysis code: https://github.com/ramonacirstian/fa_normative_modeling
@@ -140,17 +142,17 @@ IMPORTANT: When you delete a version, say why in `CHANGES.md`.
 
 # Using a model 
 
-* Use the `fetch_models` function from PCNtoolkit in your analysis
-* Users never type a SURFdrive path. Only `fetch_models` knows the paths, so if folders change we fix it once for everyone.
+* Use the `fetch_model` function from PCNtoolkit in your analysis
+* Users never type a SURFdrive path. Only `fetch_model` knows the paths, so if folders change we fix it once for everyone.
 
-![How fetch_models works](images/pretrained_fetch_models.svg)
+![How fetch_model works](images/pretrained_fetch_model.svg)
 
 <details>
 <summary><b>Future migration: git + git-annex + versioned storage</b></summary>
 
 **What changes**
 - We remove two folder layers and user browses only the latest model:
-  `models/sMRI/meas-thickness_atlas-DES_alg-HBRSHASHb_model.zip` and `..._README.md` 
+  `models/sMRI/meas-thickness_atlas-DES_alg-HBRSHASHb.zip` and `..._README.md` 
 - `CHANGES.md` is dropped. Version history moves to git: one commit and one tag per release.
 - current READMEs describing the model become machine-readable JSON sidecars (`<model_name>.json`, BIDS-style). It can be generated mostly from `normative_model.json` by a script, easy to review and and check automatically. Keep in mind that it is more restricted though, e.g. needs specific fields so that the scripts and checks work well.
 - The files is tracked by GitHub. The zips themselves are stored in a versioned S3 bucket (e.g. SURF Object Store) that shows only the latest version and keeps older ones (SURFdrive cant do that, that is why we need S3 bucket with versioning e.g., how OpenNeuro does it).
@@ -166,7 +168,7 @@ IMPORTANT: When you delete a version, say why in `CHANGES.md`.
 - Existing DataLad/git-annex tools for downloading, checksums and old versions
 
 **How, without disrupting users**
-- `fetch_models(name, version)` keeps working: only the download links in the registry change.
+- `fetch_model(name, version)` keeps working: only the download links in the registry change.
 - Model names and version numbers stay the same.
 - Every existing version is replayed as its own commit, using its `CHANGES.md` entry as the commit message, its release date, and a tag.
 - The current SURFdrive share stays online, read-only, with a README pointing to the new location.
