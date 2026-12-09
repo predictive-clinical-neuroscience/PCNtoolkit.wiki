@@ -12,17 +12,19 @@ braincharts_v1.x.x_versioned/
 ├── models/
 │   └── anat/                                            ← modality folder: e.g., anat = sMRI
 │       ├── README.md                                    ← names and values used in this modality
-│       └── meas-thickness_atlas-DES_alg-BLRw/
-│           ├── CHANGES.md                               ← what changed in each version
-│           ├── 1.0/                                     ← the version
-│           │   ├── README.md                            ← model info for this version
-│           │   └── meas-thickness_atlas-DES_alg-BLRw.zip
-│           └── 1.1/                                     ← new version, more subjects
-│               ├── README.md
-│               └── meas-thickness_atlas-DES_alg-BLRw.zip
+│       └── thickness/                                   ← measure folder: the meas- value
+│           └── meas-thickness_atlas-DES_alg-BLRw/
+│               ├── CHANGES.md                           ← what changed in each version
+│               ├── 1.0/                                 ← the version
+│               │   ├── README.md                        ← model info for this version
+│               │   └── meas-thickness_atlas-DES_alg-BLRw.zip
+│               └── 1.1/                                 ← new version, more subjects
+│                   ├── README.md
+│                   └── meas-thickness_atlas-DES_alg-BLRw.zip
 └── correlation_matrices/                                ← same layout, for longitudinal models
     └── anat/
-        └── meas-thickness_atlas-DES_corrmat/
+        └── thickness/
+            └── meas-thickness_atlas-DK_corrmat/
 ```
 
 * Never overwrite an existing version folder. Make a new one.
@@ -38,11 +40,9 @@ meas-<measure>_atlas-<atlas>[_extracov-<extra>][_sw-<software>][_ref-<population
 
 | Key   | Meaning                               | Values                                                          |
 |-------|---------------------------------------|-----------------------------------------------------------------|
-| meas  | What is modelled                      | thickness, area, SCvolume, GMvolume, WMvolume, jacobian, fa, fc |
+| meas  | What is modelled                      | thickness, area, SCvolume (subcortical volume), GMvolume (grey matter volume), WMvolume (white matter volume), jacobian, fa, fc |
 | atlas | How the brain is divided into regions | DES, DK, aseg, JHU, Yeo17, vox (voxelwise models)               |
 | alg   | Algorithm                             | BLRw, HBRSHASHb                                                 |
-
-* Volumes: `SCvolume` = subcortical, `GMvolume` = grey matter, `WMvolume` = white matter.
 
 Optional keys:
 
@@ -157,7 +157,6 @@ IMPORTANT: When you delete a version, say why in `CHANGES.md`.
 - current READMEs describing the model become machine-readable JSON sidecars (`<model_name>.json`, BIDS-style). It can be generated mostly from `normative_model.json` by a script, easy to review and and check automatically. Keep in mind that it is more restricted though, e.g. needs specific fields so that the scripts and checks work well.
 - The files is tracked by GitHub. The zips themselves are stored in a versioned S3 bucket (e.g. SURF Object Store) that shows only the latest version and keeps older ones (SURFdrive cant do that, that is why we need S3 bucket with versioning e.g., how OpenNeuro does it).
 - New models and versions come in as pull requests. A maintainer reviews and publishes.
-- If the models per modality become too many, then add one more folder layer with the measure eg, models/anat/**area**/meas-area...
 
 **Why**
 - Open to the wider community: anyone can propose a model through a PR (easy to do: they add new model in a drive folder and share it in the PR + add a new readme, no need for them to use git annex)
