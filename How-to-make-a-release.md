@@ -21,11 +21,13 @@ We have two kinds of releases:
 
    > `release.yml` will look for `# Version 1.2.0` title in `CHANGES`
 
-3. Run `python render_citation.py` to generate the list of contributors: This list is generated in the `CITATION.cff` file which is then used by Zenodo and Github to create citations. The contributors include everyone who has contributed since the beginning, and they are ordered by how many lines of code each person has added, from most to least. For known contributors we add the affiliations too.
+3a. Run `python render_citation.py` to generate the list of contributors: This list is generated in the `CITATION.cff` file which is then used by Zenodo and Github to create citations. The contributors include everyone who has contributed since the beginning, and they are ordered by how many lines of code each person has added, from most to least. For known contributors we add the affiliations too.
 
 <img width="600" height="300" alt="Screenshot 2026-03-24 170015" src="https://github.com/user-attachments/assets/e750c418-783e-4633-ac34-9b12b353dabc" />
 
-<br/><br/>
+<br/>
+
+3b. Run `python doc/usage_and_impact.py` to update the *Usage and impact* page of the website.
 
 **GitHub steps: GitHub release, website, Zenodo**
 
