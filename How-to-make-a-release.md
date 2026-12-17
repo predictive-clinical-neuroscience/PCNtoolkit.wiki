@@ -21,17 +21,17 @@ We have two kinds of releases:
 
    > `release.yml` will look for `# Version 1.2.0` title in `CHANGES`
 
-3a. Run `python render_citation.py` to generate the list of contributors: This list is generated in the `CITATION.cff` file which is then used by Zenodo and Github to create citations. The contributors include everyone who has contributed since the beginning, and they are ordered by how many lines of code each person has added, from most to least. For known contributors we add the affiliations too.
+3. Run `python render_citation.py` to generate the list of contributors: This list is generated in the `CITATION.cff` file which is then used by Zenodo and Github to create citations. The contributors include everyone who has contributed since the beginning, and they are ordered by how many lines of code each person has added, from most to least. For known contributors we add the affiliations too.
 
 <img width="600" height="300" alt="Screenshot 2026-03-24 170015" src="https://github.com/user-attachments/assets/e750c418-783e-4633-ac34-9b12b353dabc" />
 
-<br/>
+<sub>&nbsp;</sub>
 
-3b. Run `python doc/usage_and_impact.py` to update the *Usage and impact* page of the website.
+4. Run `python doc/usage_and_impact.py` to update the *Usage and impact* page of the website.
 
 **GitHub steps: GitHub release, website, Zenodo**
 
-4. Merge dev to master. This merge to master _triggers_ the webhook to rebuild the stable website AND _triggers_ **a github action (`release.yml`) that performs steps 5 and 6**.
+5. Merge dev to master. This merge to master _triggers_ the webhook to rebuild the stable website AND _triggers_ **a github action (`release.yml`) that performs steps 6 and 7**.
 
    
    > For the GH action to work you need to merge: 
@@ -46,13 +46,13 @@ We have two kinds of releases:
 
    <img width="700" height="250" alt="image" src="https://github.com/user-attachments/assets/c85ef61f-4aad-45d1-8d84-be334b9e0a6d" />
 
-5. Merge master back to dev. 
+6. Merge master back to dev. 
 
    > Note: The GitHub Action opens a PR, you still have to merge it manually.
 
-6. Create a [GitHub Release](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/releases/new): Here you can create a new tag that matches the released version (e.g., v1.2.0). Then paste the contents of the CHANGES file there too.
+7. Create a [GitHub Release](https://github.com/predictive-clinical-neuroscience/PCNtoolkit/releases/new): Here you can create a new tag that matches the released version (e.g., v1.2.0). Then paste the contents of the CHANGES file there too.
 
-7. This release triggers [Zenodo](https://zenodo.org/records/19206920), which creates a new publication.
+8. This release triggers [Zenodo](https://zenodo.org/records/19206920), which creates a new publication.
 
 <br>
 
@@ -60,9 +60,9 @@ We have two kinds of releases:
 
 For the steps below checkout to the `master` branch:
 
-8. Build the Python package: Run `pip install build` and then `python -m build`. This creates dist/pcntoolkit-1.2.0.tar.gz and dist/pcntoolkit-1.2.0-py3-none-any.whl
+9. Build the Python package: Run `pip install build` and then `python -m build`. This creates dist/pcntoolkit-1.2.0.tar.gz and dist/pcntoolkit-1.2.0-py3-none-any.whl
 
-9. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*1.2.0*`. It will ask for your user's API token. 
+10. Upload to PyPI: Run `pip install twine` and then `twine upload dist/*1.2.0*`. It will ask for your user's API token. 
 
    > **Note 1**: To make an API token, go to your PyPI account settings and generate one, then create a file in `$HOME/.pypirc` (`$HOME/` is `C:/Users/user` in Windows) and add the token in there:
    >
@@ -98,7 +98,7 @@ For the steps below checkout to the `master` branch:
 
 **Dissemination**
 
-10. It is a good practice to share the release in [Neurostars](https://neurostars.org/tags/c/announcements/6/pcntoolkit/1106) and inform users to upgrade the package with: `pip install --upgrade pcntoolkit`
+11. It is a good practice to share the release in [Neurostars](https://neurostars.org/tags/c/announcements/6/pcntoolkit/1106) and inform users to upgrade the package with: `pip install --upgrade pcntoolkit`
 
 <br>
 
