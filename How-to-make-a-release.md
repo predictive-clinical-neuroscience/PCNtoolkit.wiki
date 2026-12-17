@@ -111,9 +111,10 @@ When enough bug fixes are backported to `master` (see [Copying bug fixes from de
 
 1. Create a branch from `master` (e.g. `<github-username>/release-1.3.1`)
 2. Bump version: Edit `pyproject.toml,` e.g., change version = "1.3.0" to version = "1.3.1"
-3. Edit `CHANGES ` file.
+3. Edit `CHANGES` file
    > `release.yml` will look for `# Version 1.3.1` title in `CHANGES`
 
+   Also run `render_citation.py` and `doc/usage_and_impact.py`.
 <br>
 
 **GitHub steps: GitHub release, website, Zenodo**
