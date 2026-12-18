@@ -123,6 +123,8 @@ When enough bug fixes are backported to `master` (see [Copying bug fixes from de
 
    > Note: The pull request from master to dev will have conflicts on the `version` line of `pyproject.toml` (e.g. `master` has 1.3.1, `dev` has 1.4.0). Always keep the `dev` version.
 
+   > Resolve master→dev PR conflicts, on a new branch made from dev. Better locally and not in GitHub's web editor as it commits the fix onto master, which then gets all of dev.
+
 <br>
 
 **PyPI steps**
